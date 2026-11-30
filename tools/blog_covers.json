@@ -323,5 +323,10 @@
   "category": "Weight loss",
   "glyph": "trend",
   "pal": 3
+ },
+ "menu-1500-calorias": {
+  "category": "Healthy eating",
+  "glyph": "leaf",
+  "pal": 4
  }
 }

@@ -6,7 +6,7 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 
 ### `/about/`
 - **Title** (49): Sobre Fotocal: quién hace el contador de calorías
-- **Description** (146): Una persona en Madrid, una app y ninguna historia que venderte. Quién hace Fotocal, por qué existe, de qué vive y qué no hará nunca con tus datos.
+- **Description** (150): Una persona en Madrid, una app y ninguna historia que venderte. Quién hace Fotocal app, por qué existe, de qué vive y qué no hará nunca con tus datos.
 - **H1**: Una persona, una app y ninguna historia que venderte.
 
 ### `/account-deletion/`
@@ -16,7 +16,7 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 
 ### `/ai/`
 - **Title** (56): Coach de nutrición con IA gratis: pregunta qué comer hoy
-- **Description** (153): Coach Kal lee tu diario y te dice qué comer, si un plato te encaja hoy y cómo ajustar tu dieta. Mensajes sin límite en todos los planes, gratis incluido.
+- **Description** (155): Coach Kal, el coach de Fotocal app, lee tu diario y te dice qué comer y si un plato te encaja hoy. Mensajes sin límite en todos los planes, también gratis.
 - **H1**: El coach de nutrición con IA que ya ha leído tu diario.
 
 ### `/blog/added-sugar-vs-natural-sugar/`
@@ -274,6 +274,11 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **Description** (125): Preparar comidas ahorra tiempo, dinero y decisiones a última hora. Un sistema para principiantes, con cómo cocinar en tandas.
 - **H1**: Meal prep para principiantes: un sistema sencillo
 
+### `/blog/menu-1500-calorias/`
+- **Title** (57): Menú de 1.500 calorías con comida española: 3 días reales
+- **Description** (152): Menú de 1.500 calorías con comida española: tres días completos de 1.429 a 1.465 kcal, con lentejas, paella y hasta una caña. Mira si 1.500 es tu cifra.
+- **H1**: Menú de 1.500 calorías con comida española: tres días reales
+
 ### `/blog/mindful-eating-beginners-guide/`
 - **Title** (58): Alimentación consciente: guía para principiantes — Fotocal
 - **Description** (148): Alimentación consciente con poco tiempo: comer con atención plena puede ayudarte a disfrutar más de la comida y a comer de más con menos frecuencia.
@@ -410,157 +415,157 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **H1**: Calculadora de TMB y GET (metabolismo basal)
 
 ### `/calorias/aceite-de-oliva/`
-- **Title** (54): Calorías de una cucharada de aceite de oliva — Fotocal
+- **Title** (57): Calorías del aceite de oliva: 80 kcal por cucharada (9 g)
 - **Description** (155): Una ración de aceite de oliva (9 g) tiene 80 kcal, 889 por 100 g: 0 g de proteínas, 0 g de hidratos y 9 g de grasas. Con la ración real y platos parecidos.
 - **H1**: Calorías del aceite de oliva
 
 ### `/calorias/albondigas-en-salsa/`
-- **Title** (51): Calorías de las albóndigas en salsa: ración y 100 g
+- **Title** (56): Calorías de las albóndigas en salsa: 394 kcal por ración
 - **Description** (132): Una ración de albóndigas en salsa (241 g) tiene 394 kcal, 163 por 100 g: 29,3 g de proteínas, 12,8 g de hidratos y 23,9 g de grasas.
 - **H1**: Calorías de las albóndigas en salsa
 
 ### `/calorias/almendras/`
-- **Title** (51): Calorías de las almendras: ración y 100 g — Fotocal
+- **Title** (53): Calorías de las almendras: 174 kcal por puñado (30 g)
 - **Description** (117): Una ración de almendras (30 g) tiene 174 kcal, 580 por 100 g: 6,3 g de proteínas, 6,5 g de hidratos y 15 g de grasas.
 - **H1**: Calorías de las almendras
 
 ### `/calorias/arroz-a-la-cubana/`
-- **Title** (56): Calorías del arroz a la cubana: ración y 100 g — Fotocal
+- **Title** (58): Calorías del arroz a la cubana: 411 kcal por plato (305 g)
 - **Description** (130): Una ración de arroz a la cubana (305 g) tiene 411 kcal, 135 por 100 g: 12,2 g de proteínas, 58,3 g de hidratos y 13,8 g de grasas.
 - **H1**: Calorías del arroz a la cubana
 
 ### `/calorias/arroz-con-leche/`
-- **Title** (54): Calorías del arroz con leche: ración y 100 g — Fotocal
+- **Title** (57): Calorías del arroz con leche: 182 kcal por unidad (150 g)
 - **Description** (126): Una ración de arroz con leche (150 g) tiene 182 kcal, 121 por 100 g: 4,5 g de proteínas, 28,4 g de hidratos y 5,1 g de grasas.
 - **H1**: Calorías del arroz con leche
 
 ### `/calorias/bacalao-al-pil-pil/`
-- **Title** (57): Calorías del bacalao al pil pil: ración y 100 g — Fotocal
+- **Title** (60): Calorías del bacalao al pil pil: 388 kcal por ración (180 g)
 - **Description** (130): Una ración de bacalao al pil pil (180 g) tiene 388 kcal, 216 por 100 g: 34,6 g de proteínas, 2,1 g de hidratos y 26,3 g de grasas.
 - **H1**: Calorías del bacalao al pil pil
 
 ### `/calorias/barra-de-pan/`
-- **Title** (53): Calorías de la barra de pan: ración y 100 g — Fotocal
+- **Title** (54): Calorías de la barra de pan: 133 kcal por trozo (50 g)
 - **Description** (153): Una ración de barra de pan (50 g) tiene 133 kcal, 266 por 100 g: 4,4 g de proteínas, 24,7 g de hidratos y 1,7 g de grasas. Qué pesa una ración de verdad.
 - **H1**: Calorías de la barra de pan
 
 ### `/calorias/bocadillo-de-calamares/`
-- **Title** (51): Calorías del bocadillo de calamares: ración y 100 g
+- **Title** (56): Calorías del bocadillo de calamares: 408 kcal por unidad
 - **Description** (134): Una ración de bocadillo de calamares (180 g) tiene 408 kcal, 227 por 100 g: 21,5 g de proteínas, 59,9 g de hidratos y 8,5 g de grasas.
 - **H1**: Calorías del bocadillo de calamares
 
 ### `/calorias/bocadillo-de-jamon-serrano/`
-- **Title** (55): Calorías del bocadillo de jamón serrano: ración y 100 g
+- **Title** (60): Calorías del bocadillo de jamón serrano: 495 kcal por unidad
 - **Description** (139): Una ración de bocadillo de jamón serrano (180 g) tiene 495 kcal, 275 por 100 g: 24,9 g de proteínas, 61,7 g de hidratos y 16,3 g de grasas.
 - **H1**: Calorías del bocadillo de jamón serrano
 
 ### `/calorias/cafe-con-leche/`
-- **Title** (53): Calorías del café con leche: ración y 100 g — Fotocal
+- **Title** (60): Calorías del café con leche: 91 kcal por taza y 46 por 100 g
 - **Description** (153): Una ración de café con leche (200 g) tiene 91 kcal, 46 por 100 g: 4,5 g de proteínas, 7,7 g de hidratos y 4,7 g de grasas. Qué pesa una ración de verdad.
 - **H1**: Calorías del café con leche
 
 ### `/calorias/calamares-a-la-romana/`
-- **Title** (53): Calorías de los calamares a la romana: ración y 100 g
+- **Title** (58): Calorías de los calamares a la romana: 255 kcal por ración
 - **Description** (134): Una ración de calamares a la romana (150 g) tiene 255 kcal, 170 por 100 g: 26,1 g de proteínas, 11,8 g de hidratos y 10,9 g de grasas.
 - **H1**: Calorías de los calamares a la romana
 
 ### `/calorias/callos-a-la-madrilena/`
-- **Title** (53): Calorías de los callos a la madrileña: ración y 100 g
+- **Title** (58): Calorías de los callos a la madrileña: 516 kcal por ración
 - **Description** (134): Una ración de callos a la madrileña (300 g) tiene 516 kcal, 172 por 100 g: 42,6 g de proteínas, 15,4 g de hidratos y 31,7 g de grasas.
 - **H1**: Calorías de los callos a la madrileña
 
 ### `/calorias/cana-de-cerveza/`
-- **Title** (56): Calorías de la caña de cerveza: ración y 100 g — Fotocal
+- **Title** (56): Calorías de la caña de cerveza: 86 kcal por caña (200 g)
 - **Description** (121): Una ración de caña de cerveza (200 g) tiene 86 kcal, 43 por 100 g: 0,9 g de proteínas, 7,1 g de hidratos y 0 g de grasas.
 - **H1**: Calorías de la caña de cerveza
 
 ### `/calorias/churros-con-chocolate/`
-- **Title** (53): Calorías de los churros con chocolate: ración y 100 g
+- **Title** (58): Calorías de los churros con chocolate: 531 kcal por ración
 - **Description** (134): Una ración de churros con chocolate (200 g) tiene 531 kcal, 266 por 100 g: 10,7 g de proteínas, 47,6 g de hidratos y 32,7 g de grasas.
 - **H1**: Calorías de los churros con chocolate
 
 ### `/calorias/coca-cola-zero/`
-- **Title** (55): Calorías de la Coca-Cola Zero: ración y 100 g — Fotocal
+- **Title** (60): Calorías de la Coca-Cola Zero: 7 kcal por lata y 2 por 100 g
 - **Description** (118): Una ración de Coca-Cola Zero (330 g) tiene 7 kcal, 2 por 100 g: 0,4 g de proteínas, 1 g de hidratos y 0,1 g de grasas.
 - **H1**: Calorías de la Coca-Cola Zero
 
 ### `/calorias/cocido-madrileno/`
-- **Title** (55): Calorías del cocido madrileño: ración y 100 g — Fotocal
+- **Title** (57): Calorías del cocido madrileño: 594 kcal por plato (400 g)
 - **Description** (129): Una ración de cocido madrileño (400 g) tiene 594 kcal, 149 por 100 g: 44,5 g de proteínas, 49,7 g de hidratos y 24,2 g de grasas.
 - **H1**: Calorías del cocido madrileño
 
 ### `/calorias/copa-de-vino-tinto/`
-- **Title** (59): Calorías de la copa de vino tinto: ración y 100 g — Fotocal
+- **Title** (60): Calorías de la copa de vino tinto: 128 kcal por copa (150 g)
 - **Description** (125): Una ración de copa de vino tinto (150 g) tiene 128 kcal, 85 por 100 g: 0,1 g de proteínas, 3,9 g de hidratos y 0 g de grasas.
 - **H1**: Calorías de la copa de vino tinto
 
 ### `/calorias/croissant/`
-- **Title** (46): Calorías del cruasán: ración y 100 g — Fotocal
+- **Title** (57): Calorías del cruasán: 252 kcal por unidad y 420 por 100 g
 - **Description** (155): Una ración de cruasán (60 g) tiene 252 kcal, 420 por 100 g: 4 g de proteínas, 27,4 g de hidratos y 13,6 g de grasas. Con la ración real y platos parecidos.
 - **H1**: Calorías del cruasán
 
 ### `/calorias/croquetas-de-jamon/`
-- **Title** (54): Calorías de las croquetas de jamón: por unidad y 100 g
+- **Title** (55): Calorías de las croquetas de jamón: 290 kcal por ración
 - **Description** (146): Cuatro croquetas de jamón (120 g) tienen 290 kcal, 242 por 100 g. Cuántas kcal tienen 1, 2, 4, 5 o 6 croquetas, y cuánto suman las grandes de bar.
 - **H1**: Calorías de las croquetas de jamón
 
 ### `/calorias/empanada-gallega/`
-- **Title** (57): Calorías de la empanada gallega: ración y 100 g — Fotocal
+- **Title** (53): Calorías de la empanada gallega: 400 kcal por porción
 - **Description** (154): Una ración de empanada gallega (150 g) tiene 400 kcal, 267 por 100 g: 12 g de proteínas, 42 g de hidratos y 20 g de grasas. Qué pesa una ración de verdad.
 - **H1**: Calorías de la empanada gallega
 
 ### `/calorias/ensalada-mixta/`
-- **Title** (55): Calorías de la ensalada mixta: ración y 100 g — Fotocal
+- **Title** (57): Calorías de la ensalada mixta: 210 kcal por plato (253 g)
 - **Description** (125): Una ración de ensalada mixta (253 g) tiene 210 kcal, 83 por 100 g: 12,4 g de proteínas, 9,1 g de hidratos y 14,2 g de grasas.
 - **H1**: Calorías de la ensalada mixta
 
 ### `/calorias/ensaladilla-rusa/`
-- **Title** (57): Calorías de la ensaladilla rusa: ración y 100 g — Fotocal
+- **Title** (60): Calorías de la ensaladilla rusa: 375 kcal por ración (205 g)
 - **Description** (128): Una ración de ensaladilla rusa (205 g) tiene 375 kcal, 183 por 100 g: 9,9 g de proteínas, 24,5 g de hidratos y 26,5 g de grasas.
 - **H1**: Calorías de la ensaladilla rusa
 
 ### `/calorias/espaguetis-bolonesa/`
-- **Title** (56): Calorías de los espaguetis a la boloñesa: ración y 100 g
+- **Title** (60): Calorías de los espaguetis a la boloñesa: 489 kcal por plato
 - **Description** (135): Una ración de espaguetis a la boloñesa (300 g) tiene 489 kcal, 163 por 100 g: 25,2 g de proteínas, 61 g de hidratos y 15,1 g de grasas.
 - **H1**: Calorías de los espaguetis a la boloñesa
 
 ### `/calorias/fabada-asturiana/`
-- **Title** (57): Calorías de la fabada asturiana: ración y 100 g — Fotocal
+- **Title** (59): Calorías de la fabada asturiana: 546 kcal por plato (300 g)
 - **Description** (129): Una ración de fabada asturiana (300 g) tiene 546 kcal, 182 por 100 g: 31,8 g de proteínas, 48,6 g de hidratos y 25,4 g de grasas.
 - **H1**: Calorías de la fabada asturiana
 
 ### `/calorias/fideua/`
-- **Title** (47): Calorías de la fideuá: ración y 100 g — Fotocal
+- **Title** (58): Calorías de la fideuá: 549 kcal por ración y 186 por 100 g
 - **Description** (119): Una ración de fideuá (295 g) tiene 549 kcal, 186 por 100 g: 26,7 g de proteínas, 60,4 g de hidratos y 21,9 g de grasas.
 - **H1**: Calorías de la fideuá
 
 ### `/calorias/gambas-al-ajillo/`
-- **Title** (58): Calorías de las gambas al ajillo: ración y 100 g — Fotocal
+- **Title** (53): Calorías de las gambas al ajillo: 325 kcal por ración
 - **Description** (128): Una ración de gambas al ajillo (150 g) tiene 325 kcal, 217 por 100 g: 28,3 g de proteínas, 3,8 g de hidratos y 22,4 g de grasas.
 - **H1**: Calorías de las gambas al ajillo
 
 ### `/calorias/garbanzos-con-espinacas/`
-- **Title** (55): Calorías de los garbanzos con espinacas: ración y 100 g
+- **Title** (59): Calorías de los garbanzos con espinacas: 413 kcal por plato
 - **Description** (136): Una ración de garbanzos con espinacas (314 g) tiene 413 kcal, 132 por 100 g: 18,9 g de proteínas, 55,3 g de hidratos y 14,8 g de grasas.
 - **H1**: Calorías de los garbanzos con espinacas
 
 ### `/calorias/gazpacho/`
-- **Title** (47): Calorías del gazpacho: ración y 100 g — Fotocal
+- **Title** (53): Calorías del gazpacho: 90 kcal por bol y 36 por 100 g
 - **Description** (111): Una ración de gazpacho (250 g) tiene 90 kcal, 36 por 100 g: 2 g de proteínas, 10 g de hidratos y 5 g de grasas.
 - **H1**: Calorías del gazpacho
 
 ### `/calorias/hamburguesa-casera-con-patatas/`
-- **Title** (53): Calorías de la hamburguesa con patatas: plato y 100 g
+- **Title** (55): Calorías de la hamburguesa casera con patatas: 666 kcal
 - **Description** (141): Una ración de hamburguesa casera con patatas (310 g) tiene 666 kcal, 215 por 100 g: 36,8 g de proteínas, 57 g de hidratos y 32,1 g de grasas.
 - **H1**: Calorías de la hamburguesa casera con patatas
 
 ### `/calorias/huevo-cocido/`
-- **Title** (51): Calorías del huevo cocido: ración y 100 g — Fotocal
+- **Title** (60): Calorías del huevo cocido: 85 kcal por huevo y 155 por 100 g
 - **Description** (120): Una ración de huevo cocido (55 g) tiene 85 kcal, 155 por 100 g: 6,9 g de proteínas, 0,6 g de hidratos y 5,8 g de grasas.
 - **H1**: Calorías del huevo cocido
 
 ### `/calorias/huevos-fritos-con-patatas/`
-- **Title** (57): Calorías de los huevos fritos con patatas: ración y 100 g
+- **Title** (51): Calorías de los huevos fritos con patatas: 497 kcal
 - **Description** (138): Una ración de huevos fritos con patatas (240 g) tiene 497 kcal, 207 por 100 g: 17,2 g de proteínas, 33,8 g de hidratos y 32,9 g de grasas.
 - **H1**: Calorías de los huevos fritos con patatas
 
@@ -570,122 +575,122 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **H1**: Calorías de los platos españoles, por ración y por 100 g
 
 ### `/calorias/jamon-serrano/`
-- **Title** (52): Calorías del jamón serrano: ración y 100 g — Fotocal
+- **Title** (54): Calorías del jamón serrano: 120 kcal por ración (50 g)
 - **Description** (121): Una ración de jamón serrano (50 g) tiene 120 kcal, 240 por 100 g: 13 g de proteínas, 2,1 g de hidratos y 6,6 g de grasas.
 - **H1**: Calorías del jamón serrano
 
 ### `/calorias/lentejas-con-chorizo/`
-- **Title** (52): Calorías de las lentejas con chorizo: ración y 100 g
+- **Title** (56): Calorías de las lentejas con chorizo: 490 kcal por plato
 - **Description** (133): Una ración de lentejas con chorizo (336 g) tiene 490 kcal, 146 por 100 g: 25,7 g de proteínas, 51,2 g de hidratos y 21,5 g de grasas.
 - **H1**: Calorías de las lentejas con chorizo
 
 ### `/calorias/lentejas-estofadas/`
-- **Title** (60): Calorías de las lentejas estofadas: ración y 100 g — Fotocal
+- **Title** (54): Calorías de las lentejas estofadas: 373 kcal por plato
 - **Description** (131): Una ración de lentejas estofadas (318 g) tiene 373 kcal, 117 por 100 g: 18,1 g de proteínas, 53,8 g de hidratos y 10,9 g de grasas.
 - **H1**: Calorías de las lentejas estofadas
 
 ### `/calorias/macarrones-con-tomate/`
-- **Title** (53): Calorías de los macarrones con tomate: ración y 100 g
+- **Title** (57): Calorías de los macarrones con tomate: 435 kcal por plato
 - **Description** (131): Una ración de macarrones con tomate (300 g) tiene 435 kcal, 145 por 100 g: 17 g de proteínas, 76,8 g de hidratos y 5,9 g de grasas.
 - **H1**: Calorías de los macarrones con tomate
 
 ### `/calorias/magdalena/`
-- **Title** (50): Calorías de la magdalena: ración y 100 g — Fotocal
+- **Title** (52): Calorías de la magdalena: 154 kcal por unidad (35 g)
 - **Description** (119): Una ración de magdalena (35 g) tiene 154 kcal, 440 por 100 g: 1,9 g de proteínas, 19,4 g de hidratos y 7,6 g de grasas.
 - **H1**: Calorías de la magdalena
 
 ### `/calorias/manzana/`
-- **Title** (48): Calorías de la manzana: ración y 100 g — Fotocal
+- **Title** (56): Calorías de la manzana: 78 kcal por pieza y 52 por 100 g
 - **Description** (155): Una ración de manzana (150 g) tiene 78 kcal, 52 por 100 g: 0,4 g de proteínas, 20,7 g de hidratos y 0,3 g de grasas. Con la ración real y platos parecidos.
 - **H1**: Calorías de la manzana
 
 ### `/calorias/marmitako/`
-- **Title** (48): Calorías del marmitako: ración y 100 g — Fotocal
+- **Title** (58): Calorías del marmitako: 390 kcal por plato y 112 por 100 g
 - **Description** (153): Una ración de marmitako (347 g) tiene 390 kcal, 112 por 100 g: 32,6 g de proteínas, 35,8 g de hidratos y 12,9 g de grasas. Qué pesa una ración de verdad.
 - **H1**: Calorías del marmitako
 
 ### `/calorias/merluza-en-salsa-verde/`
-- **Title** (53): Calorías de la merluza en salsa verde: ración y 100 g
+- **Title** (58): Calorías de la merluza en salsa verde: 311 kcal por ración
 - **Description** (132): Una ración de merluza en salsa verde (221 g) tiene 311 kcal, 141 por 100 g: 38,7 g de proteínas, 3,4 g de hidratos y 15 g de grasas.
 - **H1**: Calorías de la merluza en salsa verde
 
 ### `/calorias/migas/`
-- **Title** (47): Calorías de las migas: ración y 100 g — Fotocal
+- **Title** (57): Calorías de las migas: 500 kcal por plato y 200 por 100 g
 - **Description** (112): Una ración de migas (250 g) tiene 500 kcal, 200 por 100 g: 14 g de proteínas, 55 g de hidratos y 25 g de grasas.
 - **H1**: Calorías de las migas
 
 ### `/calorias/napolitana-de-chocolate/`
-- **Title** (54): Calorías de la napolitana de chocolate: ración y 100 g
+- **Title** (59): Calorías de la napolitana de chocolate: 296 kcal por unidad
 - **Description** (134): Una ración de napolitana de chocolate (70 g) tiene 296 kcal, 423 por 100 g: 5,2 g de proteínas, 31,8 g de hidratos y 15,8 g de grasas.
 - **H1**: Calorías de la napolitana de chocolate
 
 ### `/calorias/paella-de-marisco/`
-- **Title** (58): Calorías de la paella de marisco: ración y 100 g — Fotocal
+- **Title** (53): Calorías de la paella de marisco: 458 kcal por ración
 - **Description** (130): Una ración de paella de marisco (302 g) tiene 458 kcal, 152 por 100 g: 27,4 g de proteínas, 52,6 g de hidratos y 14,5 g de grasas.
 - **H1**: Calorías de la paella de marisco
 
 ### `/calorias/paella-valenciana/`
-- **Title** (57): Calorías de la paella valenciana: ración, 100 g y marisco
+- **Title** (53): Calorías de la paella valenciana: 515 kcal por ración
 - **Description** (130): Una ración de paella valenciana (307 g) tiene 515 kcal, 168 por 100 g: 31,9 g de proteínas, 47,5 g de hidratos y 20,8 g de grasas.
 - **H1**: Calorías de la paella valenciana
 
 ### `/calorias/patatas-bravas/`
-- **Title** (56): Calorías de las patatas bravas: ración y 100 g — Fotocal
+- **Title** (59): Calorías de las patatas bravas: 380 kcal por ración (200 g)
 - **Description** (126): Una ración de patatas bravas (200 g) tiene 380 kcal, 190 por 100 g: 4,7 g de proteínas, 41,5 g de hidratos y 22,8 g de grasas.
 - **H1**: Calorías de las patatas bravas
 
 ### `/calorias/pimientos-de-padron/`
-- **Title** (51): Calorías de los pimientos de Padrón: ración y 100 g
+- **Title** (56): Calorías de los pimientos de Padrón: 120 kcal por ración
 - **Description** (130): Una ración de pimientos de Padrón (120 g) tiene 120 kcal, 100 por 100 g: 1,4 g de proteínas, 7,3 g de hidratos y 10,3 g de grasas.
 - **H1**: Calorías de los pimientos de Padrón
 
 ### `/calorias/pincho-de-tortilla/`
-- **Title** (57): Calorías del pincho de tortilla: ración y 100 g — Fotocal
+- **Title** (60): Calorías del pincho de tortilla: 198 kcal por pincho (120 g)
 - **Description** (128): Una ración de pincho de tortilla (120 g) tiene 198 kcal, 165 por 100 g: 6,7 g de proteínas, 14 g de hidratos y 11,9 g de grasas.
 - **H1**: Calorías del pincho de tortilla
 
 ### `/calorias/pizza/`
-- **Title** (46): Calorías de la pizza: ración y 100 g — Fotocal
+- **Title** (57): Calorías de la pizza: 536 kcal por ración y 268 por 100 g
 - **Description** (155): Una ración de pizza (200 g) tiene 536 kcal, 268 por 100 g: 20,7 g de proteínas, 58 g de hidratos y 24,6 g de grasas. Con la ración real y platos parecidos.
 - **H1**: Calorías de la pizza
 
 ### `/calorias/platano/`
-- **Title** (46): Calorías del plátano: ración y 100 g — Fotocal
+- **Title** (55): Calorías del plátano: 107 kcal por pieza y 89 por 100 g
 - **Description** (117): Una ración de plátano (120 g) tiene 107 kcal, 89 por 100 g: 1,3 g de proteínas, 27,4 g de hidratos y 0,4 g de grasas.
 - **H1**: Calorías del plátano
 
 ### `/calorias/pollo-asado/`
-- **Title** (50): Calorías del pollo asado: ración y 100 g — Fotocal
+- **Title** (53): Calorías del pollo asado: 344 kcal por ración (200 g)
 - **Description** (121): Una ración de pollo asado (200 g) tiene 344 kcal, 172 por 100 g: 55,8 g de proteínas, 0 g de hidratos y 11,7 g de grasas.
 - **H1**: Calorías del pollo asado
 
 ### `/calorias/potaje-de-garbanzos/`
-- **Title** (58): Calorías del potaje de garbanzos: ración y 100 g — Fotocal
+- **Title** (60): Calorías del potaje de garbanzos: 477 kcal por plato (352 g)
 - **Description** (130): Una ración de potaje de garbanzos (352 g) tiene 477 kcal, 136 por 100 g: 26 g de proteínas, 57,3 g de hidratos y 17,3 g de grasas.
 - **H1**: Calorías del potaje de garbanzos
 
 ### `/calorias/pulpo-a-la-gallega/`
-- **Title** (57): Calorías del pulpo a la gallega: ración y 100 g — Fotocal
+- **Title** (60): Calorías del pulpo a la gallega: 250 kcal por ración (200 g)
 - **Description** (125): Una ración de pulpo a la gallega (200 g) tiene 250 kcal, 125 por 100 g: 24 g de proteínas, 14 g de hidratos y 11 g de grasas.
 - **H1**: Calorías del pulpo a la gallega
 
 ### `/calorias/salmon-a-la-plancha/`
-- **Title** (58): Calorías del salmón a la plancha: ración y 100 g — Fotocal
+- **Title** (53): Calorías del salmón a la plancha: 329 kcal por ración
 - **Description** (129): Una ración de salmón a la plancha (150 g) tiene 329 kcal, 219 por 100 g: 32,5 g de proteínas, 0 g de hidratos y 21,2 g de grasas.
 - **H1**: Calorías del salmón a la plancha
 
 ### `/calorias/salmorejo/`
-- **Title** (48): Calorías del salmorejo: ración y 100 g — Fotocal
+- **Title** (55): Calorías del salmorejo: 210 kcal por bol y 84 por 100 g
 - **Description** (153): Una ración de salmorejo (250 g) tiene 210 kcal, 84 por 100 g: 4 g de proteínas, 18 g de hidratos y 13 g de grasas. Con la ración real y platos parecidos.
 - **H1**: Calorías del salmorejo
 
 ### `/calorias/sandwich-mixto/`
-- **Title** (53): Calorías del sándwich mixto (jamón y queso) — Fotocal
+- **Title** (54): Calorías del sándwich mixto de jamón y queso: 417 kcal
 - **Description** (142): Una ración de sándwich mixto de jamón y queso (145 g) tiene 417 kcal, 288 por 100 g: 17,2 g de proteínas, 42,4 g de hidratos y 19 g de grasas.
 - **H1**: Calorías del sándwich mixto de jamón y queso
 
 ### `/calorias/sopa-castellana/`
-- **Title** (56): Calorías de la sopa castellana: ración y 100 g — Fotocal
+- **Title** (58): Calorías de la sopa castellana: 347 kcal por plato (300 g)
 - **Description** (128): Una ración de sopa castellana (300 g) tiene 347 kcal, 116 por 100 g: 15,6 g de proteínas, 24,3 g de hidratos y 20,8 g de grasas.
 - **H1**: Calorías de la sopa castellana
 
@@ -695,42 +700,42 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **H1**: Tabla de calorías de los alimentos y platos españoles
 
 ### `/calorias/tarta-de-santiago/`
-- **Title** (58): Calorías de la tarta de Santiago: ración y 100 g — Fotocal
+- **Title** (54): Calorías de la tarta de Santiago: 330 kcal por porción
 - **Description** (126): Una ración de tarta de Santiago (80 g) tiene 330 kcal, 413 por 100 g: 9,3 g de proteínas, 37 g de hidratos y 17,9 g de grasas.
 - **H1**: Calorías de la tarta de Santiago
 
 ### `/calorias/tercio-de-cerveza/`
-- **Title** (56): Calorías del tercio de cerveza: ración y 100 g — Fotocal
+- **Title** (59): Calorías del tercio de cerveza: 142 kcal por tercio (330 g)
 - **Description** (125): Una ración de tercio de cerveza (330 g) tiene 142 kcal, 43 por 100 g: 1,5 g de proteínas, 11,7 g de hidratos y 0 g de grasas.
 - **H1**: Calorías del tercio de cerveza
 
 ### `/calorias/tinto-de-verano/`
-- **Title** (54): Calorías del tinto de verano: ración y 100 g — Fotocal
+- **Title** (55): Calorías del tinto de verano: 108 kcal por vaso (250 g)
 - **Description** (153): Una ración de tinto de verano (250 g) tiene 108 kcal, 43 por 100 g: 0,1 g de proteínas, 3,8 g de hidratos y 0 g de grasas. Qué pesa una ración de verdad.
 - **H1**: Calorías del tinto de verano
 
 ### `/calorias/torrijas/`
-- **Title** (50): Calorías de las torrijas: ración y 100 g — Fotocal
+- **Title** (52): Calorías de las torrijas: 228 kcal por unidad (84 g)
 - **Description** (117): Una ración de torrijas (84 g) tiene 228 kcal, 271 por 100 g: 5,6 g de proteínas, 26,8 g de hidratos y 11 g de grasas.
 - **H1**: Calorías de las torrijas
 
 ### `/calorias/tortilla-de-patatas/`
-- **Title** (60): Calorías de la tortilla de patatas: ración, 100 g, Mercadona
+- **Title** (56): Calorías de la tortilla de patatas: 248 kcal por porción
 - **Description** (142): Una ración de tortilla de patatas (150 g) tiene 248 kcal, 165 por 100 g. Por trozo, con cebolla, de 4 huevos, al microondas y la de Mercadona.
 - **H1**: Calorías de la tortilla de patatas
 
 ### `/calorias/tortilla-francesa/`
-- **Title** (58): Calorías de la tortilla francesa: ración y 100 g — Fotocal
+- **Title** (60): Calorías de la tortilla francesa: 190 kcal por unidad (97 g)
 - **Description** (128): Una ración de tortilla francesa (97 g) tiene 190 kcal, 196 por 100 g: 12,8 g de proteínas, 0,7 g de hidratos y 14,7 g de grasas.
 - **H1**: Calorías de la tortilla francesa
 
 ### `/calorias/tostada-con-aguacate/`
-- **Title** (51): Calorías de la tostada con aguacate: ración y 100 g
+- **Title** (57): Calorías de la tostada con aguacate: 277 kcal por tostada
 - **Description** (132): Una ración de tostada con aguacate (110 g) tiene 277 kcal, 252 por 100 g: 5,6 g de proteínas, 31,9 g de hidratos y 15,1 g de grasas.
 - **H1**: Calorías de la tostada con aguacate
 
 ### `/calorias/tostada-con-tomate-y-aceite/`
-- **Title** (58): Calorías de la tostada con tomate y aceite: ración y 100 g
+- **Title** (52): Calorías de la tostada con tomate y aceite: 235 kcal
 - **Description** (138): Una ración de tostada con tomate y aceite (88 g) tiene 235 kcal, 267 por 100 g: 5,2 g de proteínas, 30,9 g de hidratos y 10,3 g de grasas.
 - **H1**: Calorías de la tostada con tomate y aceite
 
@@ -771,12 +776,12 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 
 ### `/faq/`
 - **Title** (53): Preguntas frecuentes del contador de calorías Fotocal
-- **Description** (153): ¿Es gratis? ¿Funciona sin internet? ¿Qué precisión tiene? ¿Sirve en iPhone? Respuestas honestas a lo que más preguntan los usuarios de Fotocal en España.
+- **Description** (147): ¿Es gratis? ¿Funciona sin internet? ¿Qué precisión tiene? ¿Sirve en iPhone? Respuestas honestas a lo que más preguntan sobre Fotocal app en España.
 - **H1**: Lo que más se pregunta sobre el contador de calorías Fotocal.
 
 ### `/features/`
 - **Title** (59): Funciones de la app para contar calorías: foto, voz, código
-- **Description** (152): Foto, código de barras, voz, carta, Coach Kal e informe semanal, en pantallas reales. Gratis sin tarjeta: 2 escaneos con IA al día, el resto sin límite.
+- **Description** (152): Fotocal app en pantallas reales: foto, código de barras, voz, Coach Kal e informe semanal. Gratis sin tarjeta: 2 escaneos con IA al día, lo demás libre.
 - **H1**: Las funciones de la app para contar calorías: ocho formas, una sola app, gratis.
 
 ### `/features/lifestyle-mindset/`
@@ -791,22 +796,22 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 
 ### `/features/scan-barcode/`
 - **Title** (59): Escáner de código de barras de calorías y alimentos, gratis
-- **Description** (155): Escanea el código de barras de cualquier producto y mira sus calorías, su puntuación sobre 100 y si choca con tus alergias. Sin límite y gratis en Fotocal.
+- **Description** (152): Escanea el código de barras de un producto y mira sus calorías, su puntuación sobre 100 y si choca con tus alergias. Sin límite y gratis en Fotocal app.
 - **H1**: Escáner de código de barras con calorías, gratis: los envasados, ya resueltos.
 
 ### `/features/scan-food/`
 - **Title** (57): Contar calorías con foto: escáner de comida con IA gratis
-- **Description** (142): Escanea tu comida con la cámara y obtén calorías, macros e ingredientes en segundos, sin pesar. Gratis, sin tarjeta: 2 escaneos con IA al día.
+- **Description** (150): Escanea tu comida con la cámara de Fotocal app: calorías, macros e ingredientes en segundos, sin pesar. Gratis, sin tarjeta: 2 escaneos con IA al día.
 - **H1**: Contar calorías con foto, gratis: apunta con la cámara y llévate el plato entero.
 
 ### `/features/voice-logging/`
 - **Title** (53): Contar calorías por voz, gratis: di lo que has comido
-- **Description** (140): Cuenta calorías por voz: di «dos huevos y una tostada» y Fotocal lo registra con sus macros. Gratis: 1 registro por voz al día, sin tarjeta.
+- **Description** (144): Cuenta calorías por voz: di «dos huevos y una tostada» y Fotocal app lo registra con sus macros. Gratis: 1 registro por voz al día, sin tarjeta.
 - **H1**: Contar calorías por voz, gratis: solo di lo que has comido, en cualquier idioma.
 
 ### `/features/weight-loss/`
 - **Title** (49): App para adelgazar contando calorías con una foto
-- **Description** (154): Una app para adelgazar contando calorías: objetivo realista, déficit que puedas sostener y cada comida registrada con una foto. Gratis: 2 escaneos al día.
+- **Description** (147): Fotocal app para adelgazar contando calorías: objetivo realista, déficit que puedas sostener y cada comida con una foto. Gratis: 2 escaneos al día.
 - **H1**: Una app para adelgazar contando calorías, sin convertir la comida en un segundo trabajo.
 
 ### `/guias/`
@@ -815,9 +820,9 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **H1**: Guías para contar calorías y comer mejor
 
 ### `/`
-- **Title** (51): Fotocal: contador de calorías con foto (IA), gratis
-- **Description** (155): Haz una foto al plato y Fotocal cuenta calorías y macros en segundos. Gratis, sin tarjeta: 2 escaneos con IA, 1 por voz al día; código de barras ilimitado.
-- **H1**: El contador de calorías gratis que funciona con una foto.
+- **Title** (57): Fotocal – Contador de calorías con IA y foto para Android
+- **Description** (148): Fotocal app: haz una foto al plato y cuenta calorías y macros. Gratis, sin tarjeta: 2 escaneos con IA, 1 por voz al día; código de barras ilimitado.
+- **H1**: Fotocal: el contador de calorías con IA que funciona con una foto.
 
 ### `/metodologia/`
 - **Title** (53): Metodología: de dónde salen nuestras cifras — Fotocal
@@ -848,7 +853,7 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 
 ### `/en/about/`
 - **Title** (44): About Fotocal: Who Makes the Calorie Counter
-- **Description** (148): One person in Madrid, one app and no story to sell you. Who makes Fotocal, why it exists, what it lives on and what it will never do with your data.
+- **Description** (155): One person in Madrid, one app and no story to sell you. Who makes the Fotocal app, why it exists, how it earns money and what it never does with your data.
 - **H1**: One person, one app, and no story to sell you.
 
 ### `/en/account-deletion/`
@@ -858,7 +863,7 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 
 ### `/en/ai/`
 - **Title** (46): Free AI Nutrition Coach: Ask What to Eat Today
-- **Description** (152): Coach Kal reads your diary and answers what to eat, whether a meal fits today and how to adjust your diet. In your language, no message limit, any plan.
+- **Description** (143): Coach Kal, the coach in the Fotocal app, reads your diary and answers what to eat and whether a meal fits today. No message limit, on any plan.
 - **H1**: The AI nutrition coach that has already read your diary.
 
 ### `/en/blog/added-sugar-vs-natural-sugar/`
@@ -1115,6 +1120,11 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **Title** (50): Meal Prep for Beginners: A Simple System — Fotocal
 - **Description** (111): Meal prep saves time, money and last-minute decisions. A beginner-friendly system, plus how to cook in batches.
 - **H1**: Meal Prep for Beginners: A Simple System
+
+### `/en/blog/menu-1500-calorias/`
+- **Title** (54): 1,500 Calorie Meal Plan with Spanish Food: 3 Real Days
+- **Description** (153): A 1,500 calorie meal plan with Spanish food: three full days of 1,429 to 1,465 kcal, with lentils, paella and even a beer. Check if 1,500 is your number.
+- **H1**: A 1,500 calorie meal plan with Spanish food: three real days
 
 ### `/en/blog/mindful-eating-beginners-guide/`
 - **Title** (44): Mindful Eating: A Beginner’s Guide — Fotocal
@@ -1613,12 +1623,12 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 
 ### `/en/faq/`
 - **Title** (44): Fotocal FAQ: Is It Free? How Accurate Is It?
-- **Description** (155): Is it free? Does it work offline? How accurate is it? Does it run on iPhone? Honest answers to what Fotocal users ask most, checked against the app itself.
+- **Description** (152): Is it free? Does it work offline? How accurate is it? Does it run on iPhone? Honest answers to what Fotocal app users ask most, checked against the app.
 - **H1**: What people ask most about the Fotocal calorie counter.
 
 ### `/en/features/`
 - **Title** (53): Count Calories from a Photo: 8 Fotocal Features, Free
-- **Description** (152): Photo scan, barcode, voice logging, Coach Kal and a weekly report, on real screens. Free, no card: 2 AI scans and 1 voice log a day, the rest unlimited.
+- **Description** (155): The Fotocal app on real screens: photo scan, barcode, voice, Coach Kal, weekly report. Free, no card: 2 AI scans and 1 voice log a day, the rest unlimited.
 - **H1**: Calorie counter app features: eight ways to count, one app, free.
 
 ### `/en/features/lifestyle-mindset/`
@@ -1633,22 +1643,22 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 
 ### `/en/features/scan-barcode/`
 - **Title** (51): Free Barcode Scanner Calorie Counter: Scan Any Food
-- **Description** (151): Scan any product's barcode and see its calories, macros, a score out of 100 and whether it clashes with your allergies. Free and unlimited on any plan.
+- **Description** (149): Scan any product's barcode and see its calories, macros, a score out of 100 and any clash with your allergies. Free and unlimited in the Fotocal app.
 - **H1**: A free barcode scanner calorie counter: packaged food, already solved.
 
 ### `/en/features/scan-food/`
 - **Title** (51): AI Food Scanner: Count Calories from a Photo (Free)
-- **Description** (134): AI food scanner for Android: point the camera at your plate and get calories, macros and ingredients. Free, no card: 2 AI scans a day.
+- **Description** (151): AI food scanner in the Fotocal app (Android): point the camera at your plate and get calories, macros and ingredients. Free, no card: 2 AI scans a day.
 - **H1**: AI food scanner, free: point the camera, get the calories of the whole plate.
 
 ### `/en/features/voice-logging/`
 - **Title** (50): Voice Calorie Tracker, Free: Just Say What You Ate
-- **Description** (136): A voice calorie tracker: say “two eggs and toast” and Fotocal logs each food with calories and macros. Free: 1 voice log a day, no card.
+- **Description** (144): A voice calorie tracker: say “two eggs and toast” and the Fotocal app logs each food with calories and macros. Free: 1 voice log a day, no card.
 - **H1**: A voice calorie tracker, free: just say what you ate, in any language.
 
 ### `/en/features/weight-loss/`
 - **Title** (51): Weight Loss Calorie Counter App: Log Meals by Photo
-- **Description** (144): A weight loss calorie counter app: a realistic goal, a deficit you can keep and every meal logged with a photo. Free: 2 AI scans a day, no card.
+- **Description** (153): Fotocal, a weight loss calorie counter app: a realistic goal, a deficit you can keep and every meal logged with a photo. Free: 2 AI scans a day, no card.
 - **H1**: A weight loss calorie counter app that does not turn eating into a second job.
 
 ### `/en/guias/`
@@ -1657,9 +1667,9 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **H1**: Guides to counting calories and eating well
 
 ### `/en/`
-- **Title** (48): Fotocal: photo calorie counter app with AI, free
-- **Description** (152): Snap your plate and Fotocal counts calories and macros in seconds. Free, no card: 2 AI scans and 1 voice log a day; unlimited barcode scanner and coach.
-- **H1**: The free photo calorie counter app: snap your plate, get the calories.
+- **Title** (50): Fotocal – AI Photo Calorie Counter App for Android
+- **Description** (153): Fotocal app: snap your plate and count calories and macros in seconds. Free, no card: 2 AI scans, 1 voice log a day; unlimited barcode scanner and coach.
+- **H1**: Fotocal: the AI photo calorie counter app. Snap your plate, get the calories.
 
 ### `/en/metodologia/`
 - **Title** (50): Methodology: where our figures come from — Fotocal

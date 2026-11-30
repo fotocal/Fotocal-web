@@ -7,7 +7,7 @@ Raíz: https://getfotocal.com/ (español). Inglés bajo /en/ con la misma estruc
 ## /
 
 - `/404.html` — Página no encontrada — Fotocal  _noindex · ES+EN_
-- `/` — Fotocal: contador de calorías con foto (IA), gratis  _ES+EN_
+- `/` — Fotocal – Contador de calorías con IA y foto para Android  _ES+EN_
 
 ## /features/
 
@@ -34,71 +34,71 @@ Raíz: https://getfotocal.com/ (español). Inglés bajo /en/ con la misma estruc
 
 ## /calorias/
 
-- `/calorias/aceite-de-oliva/` — Calorías de una cucharada de aceite de oliva — Fotocal  _ES+EN_
-- `/calorias/albondigas-en-salsa/` — Calorías de las albóndigas en salsa: ración y 100 g  _ES+EN_
-- `/calorias/almendras/` — Calorías de las almendras: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/arroz-a-la-cubana/` — Calorías del arroz a la cubana: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/arroz-con-leche/` — Calorías del arroz con leche: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/bacalao-al-pil-pil/` — Calorías del bacalao al pil pil: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/barra-de-pan/` — Calorías de la barra de pan: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/bocadillo-de-calamares/` — Calorías del bocadillo de calamares: ración y 100 g  _ES+EN_
-- `/calorias/bocadillo-de-jamon-serrano/` — Calorías del bocadillo de jamón serrano: ración y 100 g  _ES+EN_
-- `/calorias/cafe-con-leche/` — Calorías del café con leche: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/calamares-a-la-romana/` — Calorías de los calamares a la romana: ración y 100 g  _ES+EN_
-- `/calorias/callos-a-la-madrilena/` — Calorías de los callos a la madrileña: ración y 100 g  _ES+EN_
-- `/calorias/cana-de-cerveza/` — Calorías de la caña de cerveza: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/churros-con-chocolate/` — Calorías de los churros con chocolate: ración y 100 g  _ES+EN_
-- `/calorias/coca-cola-zero/` — Calorías de la Coca-Cola Zero: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/cocido-madrileno/` — Calorías del cocido madrileño: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/copa-de-vino-tinto/` — Calorías de la copa de vino tinto: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/croissant/` — Calorías del cruasán: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/croquetas-de-jamon/` — Calorías de las croquetas de jamón: por unidad y 100 g  _ES+EN_
-- `/calorias/empanada-gallega/` — Calorías de la empanada gallega: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/ensalada-mixta/` — Calorías de la ensalada mixta: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/ensaladilla-rusa/` — Calorías de la ensaladilla rusa: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/espaguetis-bolonesa/` — Calorías de los espaguetis a la boloñesa: ración y 100 g  _ES+EN_
-- `/calorias/fabada-asturiana/` — Calorías de la fabada asturiana: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/fideua/` — Calorías de la fideuá: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/gambas-al-ajillo/` — Calorías de las gambas al ajillo: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/garbanzos-con-espinacas/` — Calorías de los garbanzos con espinacas: ración y 100 g  _ES+EN_
-- `/calorias/gazpacho/` — Calorías del gazpacho: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/hamburguesa-casera-con-patatas/` — Calorías de la hamburguesa con patatas: plato y 100 g  _ES+EN_
-- `/calorias/huevo-cocido/` — Calorías del huevo cocido: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/huevos-fritos-con-patatas/` — Calorías de los huevos fritos con patatas: ración y 100 g  _ES+EN_
+- `/calorias/aceite-de-oliva/` — Calorías del aceite de oliva: 80 kcal por cucharada (9 g)  _ES+EN_
+- `/calorias/albondigas-en-salsa/` — Calorías de las albóndigas en salsa: 394 kcal por ración  _ES+EN_
+- `/calorias/almendras/` — Calorías de las almendras: 174 kcal por puñado (30 g)  _ES+EN_
+- `/calorias/arroz-a-la-cubana/` — Calorías del arroz a la cubana: 411 kcal por plato (305 g)  _ES+EN_
+- `/calorias/arroz-con-leche/` — Calorías del arroz con leche: 182 kcal por unidad (150 g)  _ES+EN_
+- `/calorias/bacalao-al-pil-pil/` — Calorías del bacalao al pil pil: 388 kcal por ración (180 g)  _ES+EN_
+- `/calorias/barra-de-pan/` — Calorías de la barra de pan: 133 kcal por trozo (50 g)  _ES+EN_
+- `/calorias/bocadillo-de-calamares/` — Calorías del bocadillo de calamares: 408 kcal por unidad  _ES+EN_
+- `/calorias/bocadillo-de-jamon-serrano/` — Calorías del bocadillo de jamón serrano: 495 kcal por unidad  _ES+EN_
+- `/calorias/cafe-con-leche/` — Calorías del café con leche: 91 kcal por taza y 46 por 100 g  _ES+EN_
+- `/calorias/calamares-a-la-romana/` — Calorías de los calamares a la romana: 255 kcal por ración  _ES+EN_
+- `/calorias/callos-a-la-madrilena/` — Calorías de los callos a la madrileña: 516 kcal por ración  _ES+EN_
+- `/calorias/cana-de-cerveza/` — Calorías de la caña de cerveza: 86 kcal por caña (200 g)  _ES+EN_
+- `/calorias/churros-con-chocolate/` — Calorías de los churros con chocolate: 531 kcal por ración  _ES+EN_
+- `/calorias/coca-cola-zero/` — Calorías de la Coca-Cola Zero: 7 kcal por lata y 2 por 100 g  _ES+EN_
+- `/calorias/cocido-madrileno/` — Calorías del cocido madrileño: 594 kcal por plato (400 g)  _ES+EN_
+- `/calorias/copa-de-vino-tinto/` — Calorías de la copa de vino tinto: 128 kcal por copa (150 g)  _ES+EN_
+- `/calorias/croissant/` — Calorías del cruasán: 252 kcal por unidad y 420 por 100 g  _ES+EN_
+- `/calorias/croquetas-de-jamon/` — Calorías de las croquetas de jamón: 290 kcal por ración  _ES+EN_
+- `/calorias/empanada-gallega/` — Calorías de la empanada gallega: 400 kcal por porción  _ES+EN_
+- `/calorias/ensalada-mixta/` — Calorías de la ensalada mixta: 210 kcal por plato (253 g)  _ES+EN_
+- `/calorias/ensaladilla-rusa/` — Calorías de la ensaladilla rusa: 375 kcal por ración (205 g)  _ES+EN_
+- `/calorias/espaguetis-bolonesa/` — Calorías de los espaguetis a la boloñesa: 489 kcal por plato  _ES+EN_
+- `/calorias/fabada-asturiana/` — Calorías de la fabada asturiana: 546 kcal por plato (300 g)  _ES+EN_
+- `/calorias/fideua/` — Calorías de la fideuá: 549 kcal por ración y 186 por 100 g  _ES+EN_
+- `/calorias/gambas-al-ajillo/` — Calorías de las gambas al ajillo: 325 kcal por ración  _ES+EN_
+- `/calorias/garbanzos-con-espinacas/` — Calorías de los garbanzos con espinacas: 413 kcal por plato  _ES+EN_
+- `/calorias/gazpacho/` — Calorías del gazpacho: 90 kcal por bol y 36 por 100 g  _ES+EN_
+- `/calorias/hamburguesa-casera-con-patatas/` — Calorías de la hamburguesa casera con patatas: 666 kcal  _ES+EN_
+- `/calorias/huevo-cocido/` — Calorías del huevo cocido: 85 kcal por huevo y 155 por 100 g  _ES+EN_
+- `/calorias/huevos-fritos-con-patatas/` — Calorías de los huevos fritos con patatas: 497 kcal  _ES+EN_
 - `/calorias/` — Calorías de platos españoles por ración real y por 100 g  _ES+EN_
-- `/calorias/jamon-serrano/` — Calorías del jamón serrano: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/lentejas-con-chorizo/` — Calorías de las lentejas con chorizo: ración y 100 g  _ES+EN_
-- `/calorias/lentejas-estofadas/` — Calorías de las lentejas estofadas: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/macarrones-con-tomate/` — Calorías de los macarrones con tomate: ración y 100 g  _ES+EN_
-- `/calorias/magdalena/` — Calorías de la magdalena: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/manzana/` — Calorías de la manzana: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/marmitako/` — Calorías del marmitako: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/merluza-en-salsa-verde/` — Calorías de la merluza en salsa verde: ración y 100 g  _ES+EN_
-- `/calorias/migas/` — Calorías de las migas: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/napolitana-de-chocolate/` — Calorías de la napolitana de chocolate: ración y 100 g  _ES+EN_
-- `/calorias/paella-de-marisco/` — Calorías de la paella de marisco: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/paella-valenciana/` — Calorías de la paella valenciana: ración, 100 g y marisco  _ES+EN_
-- `/calorias/patatas-bravas/` — Calorías de las patatas bravas: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/pimientos-de-padron/` — Calorías de los pimientos de Padrón: ración y 100 g  _ES+EN_
-- `/calorias/pincho-de-tortilla/` — Calorías del pincho de tortilla: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/pizza/` — Calorías de la pizza: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/platano/` — Calorías del plátano: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/pollo-asado/` — Calorías del pollo asado: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/potaje-de-garbanzos/` — Calorías del potaje de garbanzos: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/pulpo-a-la-gallega/` — Calorías del pulpo a la gallega: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/salmon-a-la-plancha/` — Calorías del salmón a la plancha: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/salmorejo/` — Calorías del salmorejo: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/sandwich-mixto/` — Calorías del sándwich mixto (jamón y queso) — Fotocal  _ES+EN_
-- `/calorias/sopa-castellana/` — Calorías de la sopa castellana: ración y 100 g — Fotocal  _ES+EN_
+- `/calorias/jamon-serrano/` — Calorías del jamón serrano: 120 kcal por ración (50 g)  _ES+EN_
+- `/calorias/lentejas-con-chorizo/` — Calorías de las lentejas con chorizo: 490 kcal por plato  _ES+EN_
+- `/calorias/lentejas-estofadas/` — Calorías de las lentejas estofadas: 373 kcal por plato  _ES+EN_
+- `/calorias/macarrones-con-tomate/` — Calorías de los macarrones con tomate: 435 kcal por plato  _ES+EN_
+- `/calorias/magdalena/` — Calorías de la magdalena: 154 kcal por unidad (35 g)  _ES+EN_
+- `/calorias/manzana/` — Calorías de la manzana: 78 kcal por pieza y 52 por 100 g  _ES+EN_
+- `/calorias/marmitako/` — Calorías del marmitako: 390 kcal por plato y 112 por 100 g  _ES+EN_
+- `/calorias/merluza-en-salsa-verde/` — Calorías de la merluza en salsa verde: 311 kcal por ración  _ES+EN_
+- `/calorias/migas/` — Calorías de las migas: 500 kcal por plato y 200 por 100 g  _ES+EN_
+- `/calorias/napolitana-de-chocolate/` — Calorías de la napolitana de chocolate: 296 kcal por unidad  _ES+EN_
+- `/calorias/paella-de-marisco/` — Calorías de la paella de marisco: 458 kcal por ración  _ES+EN_
+- `/calorias/paella-valenciana/` — Calorías de la paella valenciana: 515 kcal por ración  _ES+EN_
+- `/calorias/patatas-bravas/` — Calorías de las patatas bravas: 380 kcal por ración (200 g)  _ES+EN_
+- `/calorias/pimientos-de-padron/` — Calorías de los pimientos de Padrón: 120 kcal por ración  _ES+EN_
+- `/calorias/pincho-de-tortilla/` — Calorías del pincho de tortilla: 198 kcal por pincho (120 g)  _ES+EN_
+- `/calorias/pizza/` — Calorías de la pizza: 536 kcal por ración y 268 por 100 g  _ES+EN_
+- `/calorias/platano/` — Calorías del plátano: 107 kcal por pieza y 89 por 100 g  _ES+EN_
+- `/calorias/pollo-asado/` — Calorías del pollo asado: 344 kcal por ración (200 g)  _ES+EN_
+- `/calorias/potaje-de-garbanzos/` — Calorías del potaje de garbanzos: 477 kcal por plato (352 g)  _ES+EN_
+- `/calorias/pulpo-a-la-gallega/` — Calorías del pulpo a la gallega: 250 kcal por ración (200 g)  _ES+EN_
+- `/calorias/salmon-a-la-plancha/` — Calorías del salmón a la plancha: 329 kcal por ración  _ES+EN_
+- `/calorias/salmorejo/` — Calorías del salmorejo: 210 kcal por bol y 84 por 100 g  _ES+EN_
+- `/calorias/sandwich-mixto/` — Calorías del sándwich mixto de jamón y queso: 417 kcal  _ES+EN_
+- `/calorias/sopa-castellana/` — Calorías de la sopa castellana: 347 kcal por plato (300 g)  _ES+EN_
 - `/calorias/tabla-de-calorias/` — Tabla de calorías de alimentos y platos españoles — Fotocal  _ES+EN_
-- `/calorias/tarta-de-santiago/` — Calorías de la tarta de Santiago: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/tercio-de-cerveza/` — Calorías del tercio de cerveza: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/tinto-de-verano/` — Calorías del tinto de verano: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/torrijas/` — Calorías de las torrijas: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/tortilla-de-patatas/` — Calorías de la tortilla de patatas: ración, 100 g, Mercadona  _ES+EN_
-- `/calorias/tortilla-francesa/` — Calorías de la tortilla francesa: ración y 100 g — Fotocal  _ES+EN_
-- `/calorias/tostada-con-aguacate/` — Calorías de la tostada con aguacate: ración y 100 g  _ES+EN_
-- `/calorias/tostada-con-tomate-y-aceite/` — Calorías de la tostada con tomate y aceite: ración y 100 g  _ES+EN_
+- `/calorias/tarta-de-santiago/` — Calorías de la tarta de Santiago: 330 kcal por porción  _ES+EN_
+- `/calorias/tercio-de-cerveza/` — Calorías del tercio de cerveza: 142 kcal por tercio (330 g)  _ES+EN_
+- `/calorias/tinto-de-verano/` — Calorías del tinto de verano: 108 kcal por vaso (250 g)  _ES+EN_
+- `/calorias/torrijas/` — Calorías de las torrijas: 228 kcal por unidad (84 g)  _ES+EN_
+- `/calorias/tortilla-de-patatas/` — Calorías de la tortilla de patatas: 248 kcal por porción  _ES+EN_
+- `/calorias/tortilla-francesa/` — Calorías de la tortilla francesa: 190 kcal por unidad (97 g)  _ES+EN_
+- `/calorias/tostada-con-aguacate/` — Calorías de la tostada con aguacate: 277 kcal por tostada  _ES+EN_
+- `/calorias/tostada-con-tomate-y-aceite/` — Calorías de la tostada con tomate y aceite: 235 kcal  _ES+EN_
 
 ## /calculadoras/
 
@@ -167,6 +167,7 @@ Raíz: https://getfotocal.com/ (español). Inglés bajo /en/ con la misma estruc
 - `/blog/macronutrients-101/` — Macronutrientes 101: proteína, carbohidratos y grasa  _ES+EN_
 - `/blog/maintaining-weight-loss/` — Cómo mantener el peso después de adelgazar  _ES+EN_
 - `/blog/meal-prep-for-beginners/` — Meal prep para principiantes: un sistema sencillo — Fotocal  _ES+EN_
+- `/blog/menu-1500-calorias/` — Menú de 1.500 calorías con comida española: 3 días reales  _ES+EN_
 - `/blog/mindful-eating-beginners-guide/` — Alimentación consciente: guía para principiantes — Fotocal  _ES+EN_
 - `/blog/neat-the-hidden-calorie-burn/` — NEAT: el gasto calórico oculto que estás ignorando  _ES+EN_
 - `/blog/photo-calorie-apps-accuracy/` — ¿Son precisas las apps de calorías con foto? Lo que no ven  _ES+EN_
@@ -244,4 +245,4 @@ Raíz: https://getfotocal.com/ (español). Inglés bajo /en/ con la misma estruc
 
 - `/widget/` — Calculadora gratis para tu web — Fotocal  _ES+EN_
 
-Total: 180 páginas en español, 180 con copia inglesa (360 URLs servidas).
+Total: 181 páginas en español, 181 con copia inglesa (362 URLs servidas).

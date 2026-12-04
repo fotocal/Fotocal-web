@@ -123,6 +123,12 @@ never does either, so it does not affect you.
 
 ## 3 · Write it (the bulk of the work)
 
+> **English twins PAUSED until 20 Dec 2026 (owner, 4 Dec).** A post
+> published before 21 Dec is Spanish only: add `"langs": ["es"]` to its
+> JSON and leave out `seo.en`, `en` and `faq.en`. Say «ES only until 20 Dec»
+> in the weekly log. The owner decides on 20 Dec whether English twins
+> come back.
+
 - File: `tools/blog/posts/<slug>.json`, slug in Spanish, lower case,
   hyphens. Copy the structure of `calorias-menu-del-dia.json`.
 - Fields: `slug`, no `langs` (posts are bilingual: provide `en` too, with
@@ -212,6 +218,11 @@ Then run `python3 tools/gen_dishes.py`. Each new dish must print its line
 to `existing`.
 
 ## 3c · Refresh one older page
+
+> **From 7 Dec 2026 (owner, 4 Dec): this slot follows
+> `docs/seo/keyword-rotation.md`** — one of five target pages a week, in the
+> calendar order there, plus 3–5 internal links to it. The preference list
+> below applies only once the rotation is ever stopped.
 
 Pick one page, in this order of preference:
 1. Once Search Console data exists (`docs/seo/gsc/`): a page at position

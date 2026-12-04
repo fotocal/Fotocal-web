@@ -1,0 +1,44 @@
+# Independent check that the weekly SEO routine published (added 4 Dec 2026),
+# plus the live half of the weekly site health check (job live-health).
+# The routine itself is a Claude scheduled task; this runs on GitHub's own
+# scheduler, so it still works if that task ever stops. Every Tuesday it
+# looks for a new blog post (tools/blog/posts/*.json added on main in the
+# last 7 days). If there is none, the run FAILS, and GitHub emails the
+# account that owns the repository, so a missed week is never silent.
+name: Weekly post watchdog
+
+on:
+  schedule:
+    - cron: "15 10 * * 2"     # Tuesdays 10:15 UTC (11:15 in Madrid), after the Tuesday check
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: A new post landed in the last 7 days
+        run: |
+          new=$(git log --since="7 days ago" --diff-filter=A --name-only --format= -- 'tools/blog/posts/*.json' | sort -u)
+          if [ -z "$new" ]; then
+            echo "::error::No new blog post on main in the last 7 days. The Monday routine did not publish: open the Claude Code session or ask Claude to run the weekly routine."
+            exit 1
+          fi
+          echo "New post(s) this week:"
+          echo "$new"
+
+  # The live half of the weekly site health check (tools/seo/site_health.py,
+  # added 4 Dec 2026): the Claude session cannot reach getfotocal.com, GitHub
+  # can. Report only: it never fails the run. Claude reads it from the run's
+  # summary and adds it to docs/seo/site-health.md.
+  live-health:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Live site health report
+        run: python3 tools/seo/site_health.py --live | tee -a "$GITHUB_STEP_SUMMARY"

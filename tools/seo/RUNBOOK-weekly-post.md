@@ -289,6 +289,23 @@ never leave a red deploy. If GitHub Pages itself times out ("syncing_files"
 then "Timeout reached"), re-run it once from the Actions API; if it fails
 again, report it, because that is GitHub's side.
 
+## 4b · Weekly site health check (owner, 4 Dec 2026; every Monday, after the post)
+
+1. Run `python3 tools/seo/site_health.py` (built site, both languages) and
+   read the latest `weekly-watchdog` run's `live-health` job log (the live
+   half: HTTPS, security headers, external links; it runs on GitHub each
+   Tuesday because this session cannot reach getfotocal.com).
+2. Fix **one** thing: the most important **safe** one. Keep the change small,
+   run every check in §4, and merge only if they all pass.
+3. Never on your own: delete pages, change DNS or domain settings, add paid
+   services, change the design, or change anything outside the repo.
+   Anything big or risky goes in `docs/seo/site-health.md` under "Waiting
+   for the owner", and you ask him.
+4. Update `docs/seo/site-health.md`: new findings under Open, what you fixed
+   under Fixed (with the date), and one row in the Log.
+5. First Monday of the month: add a short summary (found, fixed, still open)
+   to the monthly review in `docs/seo/monthly-report.md`.
+
 ## 5 · Weekly log and report
 
 Add one row at the top of the table in `docs/seo/weekly-log.md`: the date,

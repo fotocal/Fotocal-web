@@ -74,6 +74,14 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getfotocal.com/blog/added-sugar-vs-natural-sugar/"/>
   </url>
   <url>
+    <loc>https://getfotocal.com/blog/alimentos-con-mas-proteina/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/blog/alimentos-con-mas-proteina/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getfotocal.com/blog/alimentos-con-mas-proteina/"/>
+  </url>
+  <url>
     <loc>https://getfotocal.com/blog/app-contar-calorias-gratis/</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>monthly</changefreq>
@@ -849,7 +857,7 @@
   </url>
   <url>
     <loc>https://getfotocal.com/blog/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/blog/"/>
@@ -858,7 +866,7 @@
   </url>
   <url>
     <loc>https://getfotocal.com/en/blog/</loc>
-    <lastmod>2026-11-23</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/blog/"/>
@@ -1101,7 +1109,7 @@
   </url>
   <url>
     <loc>https://getfotocal.com/blog/series/everyday-eating/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/blog/series/everyday-eating/"/>
@@ -1110,7 +1118,7 @@
   </url>
   <url>
     <loc>https://getfotocal.com/en/blog/series/everyday-eating/</loc>
-    <lastmod>2026-11-22</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/blog/series/everyday-eating/"/>

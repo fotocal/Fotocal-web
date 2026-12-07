@@ -68,6 +68,8 @@ posts = [json.load(open(f, encoding="utf-8")) for f in sorted(glob.glob(os.path.
 import fotocal_data
 for _p in posts:
     for _l in ("es", "en"):
+        if _l not in _p:                     # Spanish-only posts ("langs": ["es"])
+            continue
         _p[_l]["body"] = re.sub(r"<!--datos:(\w+)-->", lambda m: fotocal_data.box(m.group(1), _l, "../../calorias/"), _p[_l]["body"])
         _p[_l]["body"] = re.sub(r"<!--shot:([\w-]+)-->", lambda m: fotocal_data.shot(m.group(1), _l), _p[_l]["body"])
 

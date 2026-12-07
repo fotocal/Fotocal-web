@@ -1667,3 +1667,8 @@ body:has(.calc-sticky.is-on) .lang-hint { bottom: calc(4.6rem + env(safe-area-in
 .colabora .kit-shots { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: .8rem; margin: .4rem 0 .8rem; }
 .colabora .kit-shots img { display: block; width: 100%; height: auto; border-radius: 14px; box-shadow: 0 8px 20px rgba(var(--ink-rgb), .14); }
 @media (max-width: 600px) { .colabora .kit-shots { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+/* calorie table: jump links and most-searched list (rotation 7 Dec 2026) */
+.tbl-jump { margin: .4rem 0 1.4rem; font-size: .92rem; line-height: 1.9; }
+.tbl-jump a { display: inline-block; min-height: 28px; padding: 3px 2px; }
+.tbl-popular { columns: 2 16rem; column-gap: 2rem; }
+.tbl-popular li { break-inside: avoid; margin-bottom: .3rem; }

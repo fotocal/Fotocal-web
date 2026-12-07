@@ -115,6 +115,7 @@ Raíz: https://getfotocal.com/ (español). Inglés bajo /en/ con la misma estruc
 ## /blog/
 
 - `/blog/added-sugar-vs-natural-sugar/` — Azúcar añadido y azúcar natural: la diferencia que importa  _ES+EN_
+- `/blog/alimentos-con-mas-proteina/` — Alimentos con más proteína en España, por ración real  _solo ES_
 - `/blog/app-contar-calorias-gratis/` — App para contar calorías gratis: 7 cosas que mirar  _ES+EN_
 - `/blog/are-cheat-meals-helpful-or-harmful/` — Cómo controlar los antojos sin sentir culpa — Fotocal  _noindex · → redirección · ES+EN_
 - `/blog/batch-cooking-save-time-eat-better/` — Meal prep para principiantes: un sistema sencillo — Fotocal  _noindex · → redirección · ES+EN_
@@ -245,4 +246,4 @@ Raíz: https://getfotocal.com/ (español). Inglés bajo /en/ con la misma estruc
 
 - `/widget/` — Calculadora gratis para tu web — Fotocal  _ES+EN_
 
-Total: 181 páginas en español, 181 con copia inglesa (362 URLs servidas).
+Total: 182 páginas en español, 181 con copia inglesa (363 URLs servidas).

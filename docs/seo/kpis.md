@@ -4,14 +4,14 @@ There was no Search Console access from the build environment, so no baseline nu
 
 ## The numbers
 
-| KPI | Where | Baseline (date: ____) | Month 1 | Month 2 | Month 3 | Month 6 |
+| KPI | Where | Baseline (Search Console export, 28 days to 7 Nov 2026; written 7 Dec) | Month 1 | Month 2 | Month 3 | Month 6 |
 |---|---|---|---|---|---|---|
-| Impressions, last 28 days | Search Console → Performance (Web) | | | | | |
-| Clicks, last 28 days | same | | | | | |
-| Average CTR | same | | | | | |
-| Average position | same | | | | | |
-| Pages indexed / submitted | Search Console → Pages / Sitemaps | / 300 | | | | |
-| Pages with impressions | Performance → Pages tab, count rows | | | | | |
+| Impressions, last 28 days | Search Console → Performance (Web) | 974 | | | | |
+| Clicks, last 28 days | same | 12 | | | | |
+| Average CTR | same | 1.23 % | | | | |
+| Average position | same | 15.0 (impression-weighted) | | | | |
+| Pages indexed / submitted | Search Console → Pages / Sitemaps | 130 indexed / 220 known to Google (export); 336 in the sitemap | | | | |
+| Pages with impressions | Performance → Pages tab, count rows | 114 (3 months to 7 Nov) | | | | |
 | Installs from the website | Play Console → Statistics → Store listing acquisition, filter utm_source = web | | | | | |
 | Installs by page type | same, split by utm_medium: home, features, blog, tool, dish, compare, calculadoras, calorias | | | | | |
 | Referring domains | Search Console → Links → Top linking sites | | | | | |
@@ -32,7 +32,7 @@ Thirty priority-1 rows of `docs/seo/keywords.csv` whose target page exists: seve
 | calculadora macros para perder grasa | /calculadoras/macros/ | | | | | |
 | cuánta proteína necesito al día | /calculadoras/proteinas/ | | | | | |
 | peso saludable para mi altura | /calculadoras/peso-saludable/ | | | | | |
-| app contar calorías con foto | / and /features/scan-food/ | | | | | |
+| app contar calorías con foto | / and /features/scan-food/ | about 9–10 (variants, 3 months to 7 Nov) | | | | |
 | app para contar calorías gratis | / and /blog/app-contar-calorias-gratis/ | | | | | |
 | mejor app para contar calorías gratis | /comparativa/ | | | | | |
 | alternativa a myfitnesspal | /comparativa/fotocal-vs-myfitnesspal/ | | | | | |

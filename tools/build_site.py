@@ -756,6 +756,11 @@ def render_head(src, lang, rel_path, meta):
                      lambda m: m.group(1) + '\n  <meta property="og:locale:alternate" content="%s">' % ("en_US" if other == "en" else "es_ES"), src, count=1)
     if '<meta property="og:site_name"' not in src and '<meta property="og:title"' in src:
         src = src.replace('<meta property="og:title"', '<meta property="og:site_name" content="Fotocal">\n  <meta property="og:title"', 1)
+    # Referrer policy (site health, 7 Dec 2026): GitHub Pages cannot send the
+    # header, so it goes in the HTML. Sends only the origin to other sites,
+    # never the full path; same-site links keep the full referrer.
+    if '<meta name="referrer"' not in src and '<meta name="viewport"' in src:
+        src = re.sub(r'(<meta name="viewport"[^>]*>)', lambda m: m.group(1) + '\n  <meta name="referrer" content="strict-origin-when-cross-origin">', src, count=1)
     return src
 
 

@@ -644,6 +644,29 @@ def table_page(ready_by_app):
     o('        <p class="tbl-print reveal"><button type="button" class="btn btn-ghost" onclick="window.print()">Imprimir la tabla</button></p>')
     o('      </div>\n    </header>\n    <div class="container-narrow">')
     o('      <div class="post-body reveal">')
+    # Rotation week 1 (7 Dec 2026, docs/seo/keyword-rotation.md): a direct
+    # answer, jump links and the most searched dishes first, all computed.
+    ex = [(i, figures(i)) for i in ("cafe-con-leche", "tostada-con-tomate-y-aceite", "lentejas-estofadas", "paella-valenciana")]
+    by100 = sorted(((figures(k)["per100"], k) for k in HAND))
+    lo, hi = by100[0], by100[-1]
+    o('      <div class="answer-box"><p><strong>Respuesta rápida:</strong> esta tabla de calorías reúne los %d alimentos y platos españoles de la app, con las kcal de una ración real y de 100 g. '
+      'Por ejemplo: un café con leche, %s kcal; una tostada con tomate y aceite, %s; un plato de lentejas, %s; una ración de paella, %s. Por 100 g van de %s kcal (%s) a %s (%s).</p></div>'
+      % (len(HAND), n(ex[0][1]["kcal"]), n(ex[1][1]["kcal"]), n(ex[2][1]["kcal"]), n(ex[3][1]["kcal"]),
+         n(lo[0]), HAND[lo[1]]["name_es"].lower(), n(hi[0]), HAND[hi[1]]["name_es"].lower()))
+    o('      <nav class="tbl-jump" aria-label="Ir a"><strong>Ir a:</strong> <a href="#mas-buscados">Más buscados</a> · '
+      + " · ".join('<a href="#%s">%s</a>' % (slot, label) for slot, label in SLOT_NAMES)
+      + ' · <a href="#mas-calorias">Más calorías</a> · <a href="#menos-calorias">Menos calorías</a></nav>')
+    POPULAR = ["tortilla-espanola", "paella-valenciana", "croquetas-de-jamon", "cocido-madrileno", "lentejas-estofadas", "gazpacho",
+               "patatas-bravas", "churros-con-chocolate", "pizza-2-porciones", "tostada-con-tomate-y-aceite", "cafe-con-leche", "jamon-serrano"]
+    o('      <h2 id="mas-buscados">Los más buscados</h2>')
+    o('      <p>Los platos por los que más se pregunta, con su ración y sus calorías. Cada uno tiene su página con el detalle.</p>')
+    o('      <ul class="tbl-popular">')
+    for k in POPULAR:
+        f = figures(k)
+        slug = ready_by_app.get(k)
+        nm = esc(HAND[k]["name_es"])
+        o('        <li>%s: <strong>%s kcal</strong> por %s (%s g)</li>' % (('<a href="../%s/">%s</a>' % (slug, nm)) if slug else nm, n(f["kcal"]), esc(f["serving_label"]).replace("1 ", "", 1), n(f["serving_g"])))
+    o('      </ul>')
     o('      <p>Cada fila es una entrada de la app, con la ración que la app usa; las que tienen página propia están enlazadas. Las cifras por 100 g se derivan de la ración. Son valores medios: tu plato puede quedar por encima o por debajo según la receta, el aceite y el tamaño.</p>')
     for slot, label in SLOT_NAMES:
         rows = sorted([(k, v) for k, v in HAND.items() if v.get("primarySlot") == slot], key=lambda kv: kv[1]["name_es"].lower())

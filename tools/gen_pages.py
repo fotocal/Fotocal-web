@@ -445,6 +445,8 @@ def main():
     widget()
     import partners                      # /colabora/ (approved 22-11-2026)
     partners.colabora()
+    import coach_page                    # /coach-kal-ia/ + /en/coach-kal-ai/ (owner, 7 Dec 2026)
+    coach_page.coach()
 
 
 if __name__ == "__main__":

@@ -306,6 +306,7 @@
             '<a href="' + u("contact/") + '">' + t("nav.contactUs") + '</a>' +
             '<a href="' + u("colabora/") + '">' + t("footer.partners") + '</a>' +
             '<a href="' + u("faq/") + '">' + t("nav.faq") + '</a>' +
+            '<a href="' + u(LANG === "en" ? "coach-kal-ai/" : "coach-kal-ia/") + '">' + t("footer.coachInfo") + '</a>' +
             '<a href="' + u("privacy-policy/") + '">' + t("footer.privacy") + '</a>' +
             '<a href="' + u("terms/") + '">' + t("footer.terms") + '</a>' +
             '<a href="' + u("account-deletion/") + '">' + t("footer.deletion") + '</a>' +

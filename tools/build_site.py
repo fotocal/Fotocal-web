@@ -71,7 +71,8 @@ TITLE_MAX = 60                    # beyond this Google truncates the snippet (PA
 # the repo root (assets, css, js, CNAME, robots.txt …) is left alone.
 OWNED = ["about", "account-deletion", "ai", "blog", "calculadoras", "calorias",
          "metodologia", "guias", "comparativa", "widget", "embed",            # seo-ranking, 2026-11
-         "contact", "features", "privacy-policy", "subscription", "terms", "en"]
+         "contact", "features", "privacy-policy", "subscription", "terms", "en",
+         "coach-kal-ia"]
 OWNED_FILES = ["index.html", "404.html"]
 
 # Spanish-only sections: rendered once, hreflang es + x-default, no /en/ copy.
@@ -138,10 +139,24 @@ def rel_to_root(rel_path, lang):
     return "../" * depth if depth else ""
 
 
+# Pages whose English URL is not the Spanish path under /en/ (owner, 7 Dec
+# 2026: the app opens exactly /coach-kal-ia/ and /en/coach-kal-ai/). The key
+# is the source path, the value the path each language uses instead.
+LOCALIZED_PATHS = {"coach-kal-ia/": {"en": "coach-kal-ai/"}}
+
+
+def localize(path, lang):
+    """A path from the site root (no prefix) as this language publishes it."""
+    for src_p, alts in LOCALIZED_PATHS.items():
+        if lang in alts and (path == src_p or path.startswith(src_p)):
+            return alts[lang] + path[len(src_p):]
+    return path
+
+
 def page_url(rel_path, lang):
     """Absolute public URL for a source path in a given tree."""
     p = rel_path[:-len("index.html")] if rel_path.endswith("index.html") else rel_path
-    return SITE + PREFIX[lang] + p
+    return SITE + PREFIX[lang] + localize(p, lang)
 
 
 # ── the element rewriters ───────────────────────────────────────────
@@ -571,7 +586,7 @@ def rewrite_links(src, lang, rel_path):
         # rather than to a 404.
         if root and es_only(root.rstrip("/") + "/index.html"):
             return "/%s%s" % (root, tail)
-        return "/%s%s%s" % (PREFIX[lang], root, tail)
+        return "/%s%s%s" % (PREFIX[lang], localize(root, lang), tail)
 
     src = re.sub(r'\b(href|src)="([^"]*)"',
                  lambda m: '%s="%s"' % (m.group(1), retarget(m.group(2))), src)
@@ -725,7 +740,8 @@ def render_head(src, lang, rel_path, meta):
     # Per-page share card (tools/gen_og.mjs renders one per page and language
     # into assets/og/). Only the shared card is replaced; a page that points
     # at its own artwork keeps it.
-    og_id = ("home" if rel_path == "index.html" else rel_path[:-len("/index.html")].replace("/", "-")) + "-" + lang
+    _pub = localize(rel_path, lang)          # gen_og names cards after the published path
+    og_id = ("home" if _pub == "index.html" else _pub[:-len("/index.html")].replace("/", "-")) + "-" + lang
     og_file = "assets/og/%s.jpg" % og_id
     if os.path.isfile(os.path.join(ROOT, og_file)) and re.search(r'<meta property="og:image" content="%sassets/og-image(?:-%s)?\.png">' % (re.escape(SITE), lang), src):
         # ?v= is the card's own hash: a new card is a new URL, so Facebook,
@@ -1028,7 +1044,7 @@ def main():
             s = pricing.resolve(s, lang)     # prices that arrived inside translated strings
             s = schema_dates(s)
 
-            out = os.path.join(ROOT, PREFIX[lang], rel)
+            out = os.path.join(ROOT, PREFIX[lang], localize(rel, lang))
             os.makedirs(os.path.dirname(out) or ".", exist_ok=True)
             open(out, "w", encoding="utf-8").write(s)
             written += 1

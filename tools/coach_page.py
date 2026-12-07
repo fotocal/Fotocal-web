@@ -7,8 +7,8 @@ English page its own slug.
 Same template as /metodologia/ (gen_pages.article + page). No results
 claims, no medical advice. App wording checked in the app repo
 (fotocal/fotocal, src/i18n/locales): each Coach answer has «Reportar» →
-«Informar de esta respuesta»; Ajustes has «Enviar comentarios» and
-«Informar de un problema». Data: the privacy policy (§2.6, OpenAI as the
+«Informar de esta respuesta»; Ajustes → «Ayuda y comentarios» → «Enviar sugerencias»
+(owner, 7 Dec 2026: the label in app 2.1.3 / 2.1.4). Data: the privacy policy (§2.6, OpenAI as the
 AI processor, ratings kept 90 days)."""
 import gen_dishes as GD
 from gen_pages import LANGS, article, crumbs_html, crumbs_ld, ld_block, page, write, check
@@ -58,7 +58,7 @@ BODY = {
       <h2 id="avisar">Cómo avisar de una respuesta incorrecta</h2>
       <ul>
         <li><strong>Desde la propia respuesta:</strong> bajo cada respuesta de Coach Kal, toca el botón «⋯» (Más) y luego «Informar de un problema». También puedes tocar el pulgar hacia abajo («No es útil») y decirnos qué falló.</li>
-        <li><strong>Desde Ajustes:</strong> en «Ayuda y comentarios», toca «Enviar comentarios».</li>
+        <li><strong>Desde Ajustes:</strong> en «Ayuda y comentarios», toca «Enviar sugerencias».</li>
         <li><strong>Por correo:</strong> escribe a <a href="mailto:%(email)s">%(email)s</a>, o usa el <a href="../contact/">formulario de contacto</a>.</li>
       </ul>
       <p>Leemos cada aviso: nos ayuda a corregir lo que Coach Kal hace mal. Si quieres saber más sobre lo que puede hacer, está en <a href="../ai/">Coach Kal, el coach de IA de Fotocal</a>.</p>""",
@@ -92,7 +92,7 @@ BODY = {
       <h2 id="report">How to report a wrong answer</h2>
       <ul>
         <li><strong>From the answer itself:</strong> under each Coach Kal answer, tap the «⋯» (More) button, then «Report a problem». You can also tap the thumbs-down («Not helpful») and tell us what went wrong.</li>
-        <li><strong>From Settings:</strong> under «Help &amp; feedback», tap «Send feedback».</li>
+        <li><strong>From Settings:</strong> under «Help &amp; feedback», tap «Send suggestions».</li>
         <li><strong>By email:</strong> write to <a href="mailto:%(email)s">%(email)s</a>, or use the <a href="../contact/">contact form</a>.</li>
       </ul>
       <p>We read every report: it helps us fix what Coach Kal gets wrong. To learn more about what it can do, see <a href="../ai/">Coach Kal, Fotocal's AI coach</a>.</p>""",

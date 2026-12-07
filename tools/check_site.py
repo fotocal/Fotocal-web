@@ -297,8 +297,18 @@ def main():
 
     # Spanish-only sections (PART 47) have no English copy by design.
     ES_ONLY = ("__none__/",)   # every section is bilingual since the lang-ux round (2026-11)
+    # Pages with their own English slug (build_site.LOCALIZED_PATHS, e.g.
+    # /coach-kal-ia/ ↔ /en/coach-kal-ai/) are paired back to the Spanish path.
+    sys.path.insert(0, os.path.join(ROOT, "tools"))
+    from build_site import LOCALIZED_PATHS
+    unloc = {alts["en"]: src for src, alts in LOCALIZED_PATHS.items() if "en" in alts}
+    def es_path(p):
+        for en_p, src_p in unloc.items():
+            if p.startswith(en_p):
+                return src_p + p[len(en_p):]
+        return p
     es = {r for r in rels if not r.startswith("en/")}
-    en = {r[3:] for r in rels if r.startswith("en/")}
+    en = {es_path(r[3:]) for r in rels if r.startswith("en/")}
     for missing in sorted(es - en):
         if missing.startswith(ES_ONLY):
             continue
@@ -366,16 +376,19 @@ def main():
                 fail(rel, "canonical is %r, should be %r" % (canon, self_url))
 
             alts = dict(re.findall(r'<link rel="alternate" hreflang="([^"]+)" href="([^"]+)">', html))
+            es_bare = es_path(bare) if rel.startswith("en/") else bare
+            en_bare = LOCALIZED_PATHS.get(es_bare.rsplit("index.html", 1)[0], {}).get("en")
+            en_bare = (en_bare + "index.html") if en_bare else es_bare
             want = {
-                "es": SITE + public(bare),
-                "en": SITE + "en/" + public(bare),
-                "x-default": SITE + public(bare),
+                "es": SITE + public(es_bare),
+                "en": SITE + "en/" + public(en_bare),
+                "x-default": SITE + public(es_bare),
             }
             # Spanish-only pages: the ES_ONLY sections, and any Spanish page
             # whose English twin was not rendered (blog posts with
             # "langs": ["es"]; the build drops the <!--# es-only --> marker
             # from the output, so the absence of the /en/ file is the test).
-            if bare.startswith(ES_ONLY) or (not rel.startswith("en/") and not os.path.exists(os.path.join(ROOT, "en", rel))):
+            if bare.startswith(ES_ONLY) or (not rel.startswith("en/") and not os.path.exists(os.path.join(ROOT, "en", en_bare))):
                 del want["en"]
             if alts != want:
                 fail(rel, "hreflang set is %r" % (alts,))

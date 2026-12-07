@@ -857,7 +857,7 @@
   </url>
   <url>
     <loc>https://getfotocal.com/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/blog/"/>
@@ -866,7 +866,7 @@
   </url>
   <url>
     <loc>https://getfotocal.com/en/blog/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.8</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/blog/"/>
@@ -1109,7 +1109,7 @@
   </url>
   <url>
     <loc>https://getfotocal.com/blog/series/everyday-eating/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/blog/series/everyday-eating/"/>
@@ -1118,7 +1118,7 @@
   </url>
   <url>
     <loc>https://getfotocal.com/en/blog/series/everyday-eating/</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
     <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/blog/series/everyday-eating/"/>
@@ -2654,6 +2654,24 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/calorias/tostada-con-tomate-y-aceite/"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://getfotocal.com/en/calorias/tostada-con-tomate-y-aceite/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://getfotocal.com/calorias/tostada-con-tomate-y-aceite/"/>
+  </url>
+  <url>
+    <loc>https://getfotocal.com/coach-kal-ia/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/coach-kal-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getfotocal.com/en/coach-kal-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getfotocal.com/coach-kal-ia/"/>
+  </url>
+  <url>
+    <loc>https://getfotocal.com/en/coach-kal-ai/</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+    <xhtml:link rel="alternate" hreflang="es" href="https://getfotocal.com/coach-kal-ia/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://getfotocal.com/en/coach-kal-ai/"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://getfotocal.com/coach-kal-ia/"/>
   </url>
   <url>
     <loc>https://getfotocal.com/colabora/</loc>

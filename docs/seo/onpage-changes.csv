@@ -477,3 +477,6 @@ date,url,field,old_value,new_value,primary_keyword,part
 2026-12-07,https://getfotocal.com/blog/calorias-de-las-tapas/,internal link,(none),link to /calorias/tabla-de-calorias/ with anchor «tabla de calorías por ración y por 100 g» (ES; EN twin where it exists),tabla de calorías de alimentos,rotation
 2026-12-07,https://getfotocal.com/blog/alimentos-con-mas-proteina/,internal link,(none),link to /calorias/tabla-de-calorias/ with anchor «tabla de calorías y proteínas» (ES; EN twin where it exists),tabla de calorías de alimentos,rotation
 2026-12-07,(all pages),meta,(none),"<meta name=""referrer"" content=""strict-origin-when-cross-origin""> (site health fix)",—,site-health
+2026-12-07,https://getfotocal.com/coach-kal-ia/,new page,(none),«Coach Kal: tu coach de nutrición con IA» (owner request; opened from every Coach answer in the app). Same template as /metodologia/,coach kal,coach-page
+2026-12-07,https://getfotocal.com/en/coach-kal-ai/,new page,(none),«Coach Kal: your AI nutrition coach»; own English slug via build_site LOCALIZED_PATHS,coach kal,coach-page
+2026-12-07,(all pages),footer link,(none),«Sobre Coach Kal (IA)» / «About Coach Kal (AI)» in the Empresa column,—,coach-page

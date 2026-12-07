@@ -174,9 +174,16 @@
    "high-protein-diet-benefits-and-how-to-start",
    "carbs-are-not-the-enemy",
    "dietary-fat-how-much-and-which-kinds",
-   "how-to-set-your-macros-for-weight-loss"
+   "how-to-set-your-macros-for-weight-loss",
+   "alimentos-con-mas-proteina"
   ],
-  "index": false
+  "index": false,
+  "notes": {
+   "alimentos-con-mas-proteina": {
+    "es": "Los platos españoles con más proteína por ración real y por cada 100 kcal, con un día de 110 g sin batidos.",
+    "en": "Spanish dishes with the most protein per real serving and per 100 kcal, with a 110 g day without shakes."
+   }
+  }
  },
  "beyond-macros": {
   "category": "nutrition",

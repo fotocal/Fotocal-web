@@ -74,3 +74,4 @@ The monthly routine adds one row per month: what it changed in the keyword prior
 | Month | Change | Why (data) |
 |---|---|---|
 | Nov 2026 | Start: dish queue = priority 1 rows of `keywords.csv`; posts = cluster plan, then drafts | No Search Console data yet |
+| Dec 2026 | Weekly refresh replaced by a 5-page keyword rotation (`keyword-rotation.md`); dish pages paused until 28 Dec; English twins of new posts paused until 20 Dec; baseline written in `kpis.md` | Owner, 26 Nov and 4 Dec. November export: 974 impressions and 12 clicks in 28 days, almost all brand; 89 % of non-brand impressions at position 21+; «tabla de calorías alimentos» at about 82 |

@@ -26,7 +26,6 @@ change the design, or change anything outside the repo. Ask first.
 | Found | Problem | Severity | Notes |
 |---|---|---|---|
 | 2026-12-04 | `https://ciqual.anses.fr/` answered 503 (linked as a source on many dish pages) | medium | Probably a temporary outage on their side; recheck next Tuesday before changing any link |
-| 2026-12-04 | No `Referrer-Policy` | low | Can be set in the HTML with `<meta name="referrer">`; safe candidate for a Monday fix |
 | 2026-12-04 | No `Content-Security-Policy` | low | A `<meta http-equiv>` CSP is possible but can break scripts and styles; needs a careful test first |
 | 2026-12-04 | The live run checks only the first 150 of 528 external links | low | Make the live check rotate through all external links week by week |
 
@@ -35,6 +34,7 @@ change the design, or change anything outside the repo. Ask first.
 | Found | Fixed | Problem | How |
 |---|---|---|---|
 | 2026-11-23 | 2026-11-26 | IndexNow refused every ping (403, key not verified) | New key; Bing accepts (HTTP 200) |
+| 2026-12-04 | 2026-12-07 | No referrer policy on the live site | `<meta name="referrer" content="strict-origin-when-cross-origin">` on every page, added at build time (GitHub Pages cannot send the header) |
 
 ## Waiting for the owner
 
@@ -47,3 +47,4 @@ change the design, or change anything outside the repo. Ask first.
 | Date | Built-site findings | Live findings | Fixed this week |
 |---|---|---|---|
 | 2026-12-04 | 0 (338 indexable pages, 528 external links listed) | 7: CIQUAL source link 503; 6 security headers missing (HTTPS redirect OK; 150 of 528 external links checked) | — (first run, recorded only; fixes start Monday 7 Dec) |
+| 2026-12-07 | 0 (339 indexable pages, 529 external links listed) | from the 4 Dec run: 7 (next run Tue 8 Dec) | Referrer policy on every page |

@@ -24,6 +24,11 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **Description** (149): El azúcar de la fruta no es el del refresco: la fibra cambia cómo se absorbe. Qué cuenta como azúcar añadido, cuánto es demasiado y dónde se esconde.
 - **H1**: Azúcar añadido frente a natural: lo que de verdad importa
 
+### `/blog/alimentos-con-mas-proteina/`
+- **Title** (53): Alimentos con más proteína en España, por ración real
+- **Description** (155): Alimentos con más proteína por ración real: pollo asado 55,8 g, cordero 49,5 g, dorada 40 g; y por cada 100 kcal, merluza, gambas y pavo. Tablas de la app.
+- **H1**: Alimentos con más proteína en España, por ración real (no por 100 g)
+
 ### `/blog/app-contar-calorias-gratis/`
 - **Title** (50): App para contar calorías gratis: 7 cosas que mirar
 - **Description** (153): Cómo saber si una app para contar calorías es gratis de verdad: límites diarios, prueba que cobra sola, qué es de pago, precio, cancelar y borrar cuenta.

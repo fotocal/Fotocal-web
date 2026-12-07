@@ -328,5 +328,10 @@
   "category": "Healthy eating",
   "glyph": "leaf",
   "pal": 4
+ },
+ "alimentos-con-mas-proteina": {
+  "category": "Nutrition",
+  "glyph": "chart",
+  "pal": 1
  }
 }

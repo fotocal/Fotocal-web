@@ -1672,3 +1672,6 @@ body:has(.calc-sticky.is-on) .lang-hint { bottom: calc(4.6rem + env(safe-area-in
 .tbl-jump a { display: inline-block; min-height: 28px; padding: 3px 2px; }
 .tbl-popular { columns: 2 16rem; column-gap: 2rem; }
 .tbl-popular li { break-inside: avoid; margin-bottom: .3rem; }
+/* Coach Kal page: the summary card's three points (same answer-box card) */
+.answer-box .coach-summary { margin: 0; padding-left: 1.1rem; }
+.answer-box .coach-summary li { margin: .25rem 0; line-height: 1.55; color: var(--text); }

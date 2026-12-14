@@ -333,5 +333,10 @@
   "category": "Nutrition",
   "glyph": "chart",
   "pal": 1
+ },
+ "calorias-fruta-de-temporada": {
+  "category": "Healthy eating",
+  "glyph": "apple",
+  "pal": 2
  }
 }

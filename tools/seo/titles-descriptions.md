@@ -59,6 +59,11 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **Description** (140): Calorías de un café con leche, una tostada con tomate o unos churros: seis desayunos de aquí, de 167 a 531 kcal, y el cambio que más ahorra.
 - **H1**: Calorías del desayuno español: café con leche, tostada con tomate, churros y zumo
 
+### `/blog/calorias-fruta-de-temporada/`
+- **Title** (58): Calorías de la fruta de temporada: cuánto tiene cada pieza
+- **Description** (155): Calorías de la fruta por pieza real: de 48 kcal un bol de fresas a 107 un plátano. Naranja, mandarina, manzana, uvas, melón y sandía, con cifras de la app.
+- **H1**: Calorías de la fruta de temporada: cuánto tiene cada pieza, de verdad
+
 ### `/blog/calorias-menu-del-dia/`
 - **Title** (54): Calorías de un menú del día: tres combinaciones reales
 - **Description** (127): Cuántas calorías suma un menú del día: tres combinaciones reales con cifras por ración, qué parte se llevan el pan y la bebida.
@@ -743,6 +748,11 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **Title** (52): Calorías de la tostada con tomate y aceite: 235 kcal
 - **Description** (138): Una ración de tostada con tomate y aceite (88 g) tiene 235 kcal, 267 por 100 g: 5,2 g de proteínas, 30,9 g de hidratos y 10,3 g de grasas.
 - **H1**: Calorías de la tostada con tomate y aceite
+
+### `/coach-kal-ia/`
+- **Title** (49): Coach Kal: tu coach de nutrición con IA — Fotocal
+- **Description** (140): Qué es Coach Kal, el asistente de IA de Fotocal: qué puede hacer, qué no, cuándo hablar con un profesional y qué datos usa. No es un médico.
+- **H1**: Coach Kal: tu coach de nutrición con IA
 
 ### `/colabora/`
 - **Title** (58): Colabora con Fotocal: nutricionistas y creadores — Fotocal
@@ -1590,6 +1600,11 @@ Límites: título ≤ 60 caracteres (con el sufijo « — Fotocal» solo cuando 
 - **Title** (64): Calories in Tomato Toast with Olive Oil: per Serving &amp; 100 g
 - **Description** (143): A serving of tomato toast with olive oil (88 g) has 235 kcal, 267 per 100 g: 5.2 g protein, 30.9 g carbs and 10.3 g fat. With the real serving.
 - **H1**: Calories in Tomato toast with olive oil (tostada con tomate y aceite)
+
+### `/en/coach-kal-ai/`
+- **Title** (44): Coach Kal: your AI nutrition coach — Fotocal
+- **Description** (144): What Coach Kal, the AI assistant in Fotocal, is: what it can do, what it cannot, when to see a professional and what data it uses. Not a doctor.
+- **H1**: Coach Kal: your AI nutrition coach
 
 ### `/en/colabora/`
 - **Title** (55): Partner with Fotocal: dietitians and creators — Fotocal

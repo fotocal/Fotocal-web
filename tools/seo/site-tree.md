@@ -124,6 +124,7 @@ Raíz: https://getfotocal.com/ (español). Inglés bajo /en/ con la misma estruc
 - `/blog/calorias-bocadillo/` — Calorías de un bocadillo: jamón, tortilla, calamares y más  _ES+EN_
 - `/blog/calorias-de-las-tapas/` — Calorías de las tapas: caña, bravas, croquetas y pincho  _ES+EN_
 - `/blog/calorias-desayuno-espanol/` — Calorías del desayuno español: café, tostada y churros  _ES+EN_
+- `/blog/calorias-fruta-de-temporada/` — Calorías de la fruta de temporada: cuánto tiene cada pieza  _solo ES_
 - `/blog/calorias-menu-del-dia/` — Calorías de un menú del día: tres combinaciones reales  _ES+EN_
 - `/blog/calorias-para-adelgazar-mujer/` — Calorías para adelgazar (mujer): tabla por edad  _ES+EN_
 - `/blog/calorias-para-perder-un-kilo/` — ¿Cuántas calorías hay que quemar para perder un kilo?  _ES+EN_
@@ -217,6 +218,10 @@ Raíz: https://getfotocal.com/ (español). Inglés bajo /en/ con la misma estruc
 
 - `/account-deletion/` — Eliminar la cuenta de Fotocal y tus datos  _ES+EN_
 
+## /coach-kal-ia/
+
+- `/coach-kal-ia/` — Coach Kal: tu coach de nutrición con IA — Fotocal  _solo ES_
+
 ## /colabora/
 
 - `/colabora/` — Colabora con Fotocal: nutricionistas y creadores — Fotocal  _ES+EN_
@@ -246,4 +251,4 @@ Raíz: https://getfotocal.com/ (español). Inglés bajo /en/ con la misma estruc
 
 - `/widget/` — Calculadora gratis para tu web — Fotocal  _ES+EN_
 
-Total: 182 páginas en español, 181 con copia inglesa (363 URLs servidas).
+Total: 184 páginas en español, 181 con copia inglesa (365 URLs servidas).

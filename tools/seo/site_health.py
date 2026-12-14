@@ -197,12 +197,31 @@ if "--live" in sys.argv:
     st, hd = get(SITE)
     hd = {k.lower(): v for k, v in hd.items()}
     if st != 200: add("404s, redirects and sitemap", "high", "home page answers %s" % st)
+    page = ""
+    try:
+        page = urllib.request.urlopen(urllib.request.Request(SITE, headers={"User-Agent": "fotocal-site-health/1.0"}), timeout=15).read().decode("utf-8", "replace")
+    except Exception:
+        pass
+    # A policy set with <meta> in the page counts (GitHub Pages cannot send
+    # the header; site health fix of 7 Dec 2026 put the referrer policy there).
+    meta_ok = {"referrer-policy": '<meta name="referrer"' in page,
+               "content-security-policy": 'http-equiv="Content-Security-Policy"' in page}
     for hname, why in (("strict-transport-security", "HSTS"), ("content-security-policy", "CSP"),
                        ("x-content-type-options", "nosniff"), ("referrer-policy", "referrer policy"),
                        ("permissions-policy", "permissions policy"), ("x-frame-options", "clickjacking")):
-        if hname not in hd:
+        if hname not in hd and not meta_ok.get(hname):
             add("Security", "info", "live response has no `%s` header (%s); GitHub Pages cannot set custom headers, so only a CDN in front could add it" % (hname, why))
-    for u, where in sorted(external.items())[:150]:
+    # 150 links a run, a different slice each ISO week, so every external
+    # link is checked over a few weeks (fix of 14 Dec 2026; it was always
+    # the same first 150).
+    import datetime
+    links = sorted(external.items())
+    per = 150
+    slices = max(1, -(-len(links) // per))
+    k = datetime.date.today().isocalendar()[1] % slices
+    batch = links[k * per:(k + 1) * per]
+    add("Live checks", "info", "external links checked this week: %d-%d of %d (slice %d of %d; a new slice each week)" % (k * per + 1, k * per + len(batch), len(links), k + 1, slices))
+    for u, where in batch:
         st, _ = get(u, "HEAD")
         if st in (405, 403, None):
             st, _ = get(u)

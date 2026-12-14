@@ -261,18 +261,30 @@ def macro(lang):
     for g in ("lose", "maintain", "build_muscle"):
         p = plan("f", 35, 165, 70, "light", g)
         rows.append([names[g][0 if es else 1], n(p["kcal"], lang), "%d g" % p["protein"], "%d g" % p["fat"], "%d g" % p["carbs"]])
+    rows_m = []                                  # rotation week 2 (14 Dec 2026): the same goals for a man
+    for g in ("lose", "maintain", "build_muscle"):
+        p = plan("m", 35, 178, 85, "light", g)
+        rows_m.append([names[g][0 if es else 1], n(p["kcal"], lang), "%d g" % p["protein"], "%d g" % p["fat"], "%d g" % p["carbs"]])
     if es:
         return "\n".join([
             '      <h2 id="objetivo">Macros para perder grasa, mantener o ganar músculo</h2>',
             '      <p>El reparto cambia con el objetivo. Para la misma persona (mujer, 35 años, 165 cm, 70 kg, de pie a ratos), esto es lo que da la calculadora, con calorías y macros a la vez:</p>',
             table(["Objetivo", "Calorías al día", "Proteínas", "Grasas", "Hidratos"], rows),
             '      <p>Para perder grasa sube la proteína (2,0 g por kilo) y baja el total de calorías; los hidratos son lo que queda. Las calorías salen de la <a href="../calorias-diarias/">calculadora de calorías diarias</a> y del <a href="../deficit-calorico/">déficit calórico</a>; si ya tienes tu cifra, escríbela arriba.</p>',
+            '      <h2 id="mujer-hombre">Macros para mujer y para hombre</h2>',
+            '      <p>La fórmula es la misma; cambian el peso, la altura y el gasto. Para un hombre de 35 años, 178 cm y 85 kg, también de pie a ratos, la calculadora da esto:</p>',
+            table(["Objetivo", "Calorías al día", "Proteínas", "Grasas", "Hidratos"], rows_m),
+            '      <p>La proteína sube con el peso (hasta un IMC de 25) y la grasa es un porcentaje de las calorías, así que en el hombre del ejemplo todo crece. Si buscas solo la cifra de proteína, la <a href="../proteinas/">calculadora de proteínas</a> la explica con más detalle; y si te cuesta llegar, están los <a href="../../blog/alimentos-con-mas-proteina/">alimentos con más proteína por ración</a>.</p>',
         ])
     return "\n".join([
         '      <h2 id="goal">Macros to lose fat, maintain or build muscle</h2>',
         '      <p>The split changes with the goal. For the same person (woman, 35 years, 165 cm, 70 kg, on her feet sometimes), this is what the calculator gives, calories and macros together:</p>',
         table(["Goal", "Calories a day", "Protein", "Fat", "Carbs"], rows),
         '      <p>To lose fat, protein goes up (2.0 g per kilo) and total calories come down; carbs are what is left. The calories come from the <a href="../calorias-diarias/">daily calorie calculator</a> and the <a href="../deficit-calorico/">calorie deficit</a>; if you already have your number, type it in above.</p>',
+        '      <h2 id="women-men">Macros for women and for men</h2>',
+        '      <p>The formula is the same; weight, height and burn change. For a man of 35, 178 cm and 85 kg, also on his feet sometimes, the calculator gives this:</p>',
+        table(["Goal", "Calories a day", "Protein", "Fat", "Carbs"], rows_m),
+        '      <p>Protein rises with weight (up to a BMI of 25) and fat is a share of calories, so for the man in the example everything grows. For the protein figure alone, the <a href="../proteinas/">protein calculator</a> explains it in more detail.</p>',
     ])
 
 

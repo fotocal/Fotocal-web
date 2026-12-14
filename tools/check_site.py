@@ -236,7 +236,7 @@ def check_compare_table():
         fail("assets/js/i18n.js", "cmp.note is out of date with tools/compare_data.json — run tools/compare_table.py")
     age = (datetime.date.today() - datetime.date.fromisoformat(data["checked_on"])).days
     if age > compare_table.STALE_DAYS:
-        warn("tools/compare_data.json: competitor facts last checked %d days ago — recheck the makers' sites and update checked_on" % age)
+        warn("tools/compare_data.json", "competitor facts last checked %d days ago — recheck the makers' sites and update checked_on" % age)
 
 
 # The owner's rule (9-11-2026, after an unwanted call): no phone number

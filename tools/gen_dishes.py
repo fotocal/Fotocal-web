@@ -599,6 +599,7 @@ def dish_page(d, ready_by_app):
     for x in related(d):
         o('          <a class="post-nav-item" href="../%s/"><small>Otro plato</small><strong>Calorías %s %s</strong></a>' % (x["slug"], de(x["article"]), esc(x["name"])))
     o('          <a class="post-nav-item" href="../"><small>Tabla</small><strong>Calorías de los platos españoles, por ración y por 100 g</strong></a>')
+    o('          <a class="post-nav-item" href="../tabla-de-calorias/"><small>Tabla</small><strong>Tabla de calorías de alimentos: platos y alimentos básicos por 100 g</strong></a>')
     # every dish page links the daily-calories calculator (tools-seo, 2026-11), plus its own pick
     for c in dict.fromkeys(["calorias-diarias", d.get("calc", "deficit-calorico")]):
         o('          <a class="post-nav-item" href="../../calculadoras/%s/"><small>Calculadora</small><strong>%s</strong></a>' % (c, CALCS[c]))
@@ -650,12 +651,13 @@ def table_page(ready_by_app):
     by100 = sorted(((figures(k)["per100"], k) for k in HAND))
     lo, hi = by100[0], by100[-1]
     o('      <div class="answer-box"><p><strong>Respuesta rápida:</strong> esta tabla de calorías reúne los %d alimentos y platos españoles de la app, con las kcal de una ración real y de 100 g. '
-      'Por ejemplo: un café con leche, %s kcal; una tostada con tomate y aceite, %s; un plato de lentejas, %s; una ración de paella, %s. Por 100 g van de %s kcal (%s) a %s (%s).</p></div>'
+      'Por ejemplo: un café con leche, %s kcal; una tostada con tomate y aceite, %s; un plato de lentejas, %s; una ración de paella, %s. Por 100 g van de %s kcal (%s) a %s (%s). Más abajo están también los %d <a href="#alimentos-basicos">alimentos básicos por 100 g</a>: arroz, pollo, huevo, pan, fruta…</p></div>'
       % (len(HAND), n(ex[0][1]["kcal"]), n(ex[1][1]["kcal"]), n(ex[2][1]["kcal"]), n(ex[3][1]["kcal"]),
-         n(lo[0]), HAND[lo[1]]["name_es"].lower(), n(hi[0]), HAND[hi[1]]["name_es"].lower()))
+         n(lo[0]), HAND[lo[1]]["name_es"].lower(), n(hi[0]), HAND[hi[1]]["name_es"].lower(),
+         sum(1 for v in FOODS.values() if v["group"] != "dish")))
     o('      <nav class="tbl-jump" aria-label="Ir a"><strong>Ir a:</strong> <a href="#mas-buscados">Más buscados</a> · '
       + " · ".join('<a href="#%s">%s</a>' % (slot, label) for slot, label in SLOT_NAMES)
-      + ' · <a href="#mas-calorias">Más calorías</a> · <a href="#menos-calorias">Menos calorías</a></nav>')
+      + ' · <a href="#alimentos-basicos">Alimentos básicos por 100 g</a> · <a href="#mas-calorias">Más calorías</a> · <a href="#menos-calorias">Menos calorías</a></nav>')
     POPULAR = ["tortilla-espanola", "paella-valenciana", "croquetas-de-jamon", "cocido-madrileno", "lentejas-estofadas", "gazpacho",
                "patatas-bravas", "churros-con-chocolate", "pizza-2-porciones", "tostada-con-tomate-y-aceite", "cafe-con-leche", "jamon-serrano"]
     o('      <h2 id="mas-buscados">Los más buscados</h2>')
@@ -680,6 +682,28 @@ def table_page(ready_by_app):
             name = ('<a href="../%s/">%s</a>' % (slug, esc(v["name_es"]))) if slug else esc(v["name_es"])
             o('        <tr><td>%s</td><td>%s, %s g</td><td class="hl">%s</td><td>%s</td><td>%s g</td><td>%s g</td><td>%s g</td></tr>'
               % (name, esc(f["serving_label"]), n(f["serving_g"]), n(f["kcal"]), n(f["per100"]), n(f["protein"]), n(f["carbs"]), n(f["fat"])))
+        o('      </tbody></table></div>')
+    # Owner's #3 (18 Dec 2026): the basic foods behind the dishes, per 100 g,
+    # straight from the app's USDA / CIQUAL rows (tools/dishes/app-data.json).
+    GROUPS = [("veg", "Verduras y hortalizas"), ("fruit", "Frutas"), ("meat", "Carnes y embutidos"), ("fish", "Pescados y mariscos"),
+              ("egg", "Huevos"), ("dairy", "Lácteos y quesos"), ("cereal", "Cereales, arroz y pasta"), ("bread", "Pan"),
+              ("legume", "Legumbres"), ("nut", "Frutos secos"), ("fat", "Aceites y grasas"), ("sauce", "Salsas"),
+              ("sweet", "Dulces y bollería"), ("drink", "Bebidas")]
+    nfood = sum(1 for v in FOODS.values() if v["group"] in dict(GROUPS))
+    o('      <h2 id="alimentos-basicos">Tabla de calorías de los alimentos básicos, por 100 g</h2>')
+    o('      <p>Los %d alimentos sueltos con los que la app compone los platos de arriba: arroz, pollo, huevo, pan, aceite, fruta… Cada cifra es por 100 g del alimento tal como se come (cocido si se cocina), y sale de una fila pública de USDA FoodData Central o de CIQUAL 2025 (ANSES).</p>' % nfood)
+    o('      <p class="tbl-jump">' + " · ".join('<a href="#ab-%s">%s</a>' % (g, label) for g, label in GROUPS) + '</p>')
+    for g, label in GROUPS:
+        rows = sorted((v for v in FOODS.values() if v["group"] == g), key=lambda v: v["es"].lower())
+        if not rows:
+            continue
+        o('      <h3 id="ab-%s">%s <small>(%d)</small></h3>' % (g, label, len(rows)))
+        o('      <div class="dp-table-wrap"><table class="dp-table"><thead><tr><th scope="col">Alimento</th><th scope="col">kcal / 100 g</th><th scope="col">Prot.</th><th scope="col">Hidr.</th><th scope="col">Grasa</th><th scope="col">Fuente</th></tr></thead><tbody>')
+        for v in rows:
+            p = v["per100"]
+            src = "USDA" if v["src"]["db"].startswith("USDA") else "CIQUAL"
+            o('        <tr><td>%s</td><td class="hl">%s</td><td>%s g</td><td>%s g</td><td>%s g</td><td>%s</td></tr>'
+              % (esc(v["es"]), n(r0(p["kcal"])), n(r1(p["protein"])), n(r1(p["carbs"])), n(r1(p["fat"])), src))
         o('      </tbody></table></div>')
     o('      <h2 id="mas-calorias">Los 10 alimentos con más calorías por 100 g</h2>')
     o('      <p>De las %d entradas de la tabla, estas son las más densas. Casi todas tienen en común la grasa (aceite, frutos secos, mantequilla de la bollería) y muy poca agua. Que encabecen la lista no las hace peores: se toman en raciones pequeñas, y por eso al lado va lo que suma la ración real.</p>' % len(HAND))

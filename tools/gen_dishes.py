@@ -615,11 +615,11 @@ def dish_page(d, ready_by_app):
 SLOT_NAMES = [("desayuno", "Desayunos"), ("comida", "Comidas"), ("merienda", "Meriendas y aperitivos"), ("cena", "Cenas")]
 
 def table_page(ready_by_app):
-    title = "Tabla de calorías de alimentos y platos españoles"
-    desc = ("Tabla de calorías para imprimir con los %d alimentos y platos españoles de la app Fotocal: ración, kcal por ración y por 100 g, "
-            "proteínas, hidratos y grasas." % len(HAND))
-    assert len(title) + 10 <= TITLE_MAX and 140 <= len(desc) <= 160, (len(title), len(desc))
-    title += " — Fotocal"
+    # CTR round, 18 Dec 2026 (owner): the count and «por 100 g» up front.
+    title = "Tabla de calorías de alimentos: %d platos, por 100 g" % len(HAND)
+    desc = ("Tabla de calorías de %d alimentos y platos españoles: kcal por ración y por 100 g, con proteínas, hidratos y grasas. Gratis, para consultar o imprimir."
+            % len(HAND))
+    assert len(title) <= TITLE_MAX and 140 <= len(desc) <= 160, (len(title), len(desc))
     path = "calorias/tabla-de-calorias/"
     url = SITE + path
     crumbs = [("Inicio", SITE), ("Calorías de platos", SITE + "calorias/"), ("Tabla de calorías", url)]
@@ -755,8 +755,12 @@ def hub_answer(ready, lang):
 
 
 def hub_page(ready):
-    title = "Calorías de platos españoles por ración real y por 100 g"
-    desc = "Tabla de calorías de %d platos españoles con la ración que se sirve de verdad, por 100 g, proteínas, hidratos y grasas, y la fuente de cada cifra. Sin registro." % len(ready)
+    # CTR round, 18 Dec 2026 (owner): the figure range in the snippet.
+    import dishes_en as _de
+    mains = sorted((figures(d["app_id"])["kcal"], d["name"]) for d in ready if _de.EN["group_of"].get(d["slug"]) == "platos")
+    title = "Calorías de platos españoles: %d platos por ración y 100 g" % len(ready)
+    desc = ("Calorías de platos españoles: de %s kcal (%s) a %s (%s) por ración. %d platos con ración real, por 100 g y macros."
+            % (n(mains[0][0]), mains[0][1], n(mains[-1][0]), mains[-1][1], len(ready)))
     assert len(title) <= TITLE_MAX and 140 <= len(desc) <= 160, (len(title), len(desc))
     path = "calorias/"
     url = SITE + path

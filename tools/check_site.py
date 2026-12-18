@@ -388,7 +388,11 @@ def main():
             # whose English twin was not rendered (blog posts with
             # "langs": ["es"]; the build drops the <!--# es-only --> marker
             # from the output, so the absence of the /en/ file is the test).
-            if bare.startswith(ES_ONLY) or (not rel.startswith("en/") and not os.path.exists(os.path.join(ROOT, "en", en_bare))):
+            # ...and Spanish pages whose English twin is kept out of Google
+            # (build_site.en_noindex: the English dish pages, owner 18 Dec 2026).
+            en_twin = os.path.join(ROOT, "en", en_bare)
+            twin_noindex = os.path.exists(en_twin) and 'content="noindex' in open(en_twin, encoding="utf-8").read()
+            if bare.startswith(ES_ONLY) or (not rel.startswith("en/") and (not os.path.exists(en_twin) or twin_noindex)):
                 del want["en"]
             if alts != want:
                 fail(rel, "hreflang set is %r" % (alts,))

@@ -105,6 +105,20 @@ def langs_for(rel):
     return ("es",) if es_only(rel) else LANGS
 
 
+# English pages that are rendered but kept out of Google (owner, 18 Dec 2026:
+# Spain is the market; the 63 English dish pages were 71 % shared template
+# and were holding back indexing). They stay online with noindex, follow;
+# they leave the sitemap; their Spanish twins stop declaring hreflang="en".
+# The English hub and the English calorie table are not affected.
+def en_noindex(rel):
+    return (rel.startswith("calorias/") and rel.count("/") == 2
+            and rel not in ("calorias/index.html", "calorias/tabla-de-calorias/index.html"))
+
+
+def sitemap_langs(rel):
+    return ("es",) if en_noindex(rel) else langs_for(rel)
+
+
 # ── dictionary ──────────────────────────────────────────────────────
 def load_dict():
     """Pull the two language dictionaries straight out of the JS files, so
@@ -446,6 +460,11 @@ def inject_chrome(src, lang):
     # counterparts, read from the hreflang alternates already in the head
     # (a Spanish-only page has no English alternate and goes to /en/).
     alts = dict(re.findall(r'<link rel="alternate" hreflang="(es|en)" href="%s([^"]*)">' % re.escape(SITE), src))
+    # A twin kept out of Google (en_noindex) is not an hreflang alternate, but
+    # the switcher still leads to it: <meta name="fc-twin-en"> carries the path.
+    m = re.search(r'<meta name="fc-twin-en" content="/([^"]*)">', src)
+    if m and "en" not in alts:
+        alts["en"] = m.group(1)
     for l in ("es", "en"):
         target = "/" + alts[l] if l in alts else ("/en/" if l == "en" else "/")
         nav = re.sub(r'(class="lang-item" role="option" href=")[^"]*(" hreflang="%s")' % l, r'\g<1>%s\2' % target, nav, count=1)
@@ -713,7 +732,7 @@ def render_head(src, lang, rel_path, meta):
     else:
         src = re.sub(r'<link rel="canonical" href="[^"]*">',
                      '<link rel="canonical" href="%s">' % self_url, src, count=1)
-    if es_only(rel_path):
+    if es_only(rel_path) or en_noindex(rel_path):
         # No English copy exists, so none is declared: an hreflang="en" that
         # 404s is a Search Console error, not a hint.
         alts = ('<link rel="alternate" hreflang="es" href="%s">\n'
@@ -729,6 +748,14 @@ def render_head(src, lang, rel_path, meta):
                  alts + "\n  ", src, count=1)
     src = re.sub(r'<meta property="og:url" content="[^"]*">',
                  '<meta property="og:url" content="%s">' % self_url, src, count=1)
+    if lang == "es" and en_noindex(rel_path):
+        src = re.sub(r'(<link rel="canonical"[^>]*>)', lambda m: m.group(1) + '\n  <meta name="fc-twin-en" content="/en/%s">' % localize(rel_path[:-len("index.html")], "en"), src, count=1)
+    if lang == "en" and en_noindex(rel_path):
+        robots = '<meta name="robots" content="noindex, follow">'
+        if re.search(r'<meta name="robots" content="[^"]*">', src):
+            src = re.sub(r'<meta name="robots" content="[^"]*">', robots, src, count=1)
+        else:
+            src = re.sub(r'(<meta name="viewport"[^>]*>)', lambda m: m.group(1) + "\n  " + robots, src, count=1)
 
     # The shared share card has the tagline burned into it, so there is one
     # per language. Only the shared card is swapped — the eight pages that
@@ -954,7 +981,7 @@ def write_sitemap(srcs, lastmod=None):
             continue
         path = rel[:-len("index.html")] if rel.endswith("index.html") else rel
         freq, pri = sitemap_entry(path)
-        langs = langs_for(rel)
+        langs = sitemap_langs(rel)
         lastmod = page_lastmod(rel, raw)
         for lang in langs:
             count += 1

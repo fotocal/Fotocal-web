@@ -171,6 +171,9 @@ def run(fail, warn):
     for rel in indexable:
         h = pages[rel]
         alts = dict(re.findall(r'<link rel="alternate" hreflang="(es|en)" href="%s([^"]*)">' % re.escape(SITE), h))
+        tw = re.search(r'<meta name="fc-twin-en" content="/([^"]*)">', h)      # noindexed English twin (build_site.en_noindex)
+        if tw and "en" not in alts:
+            alts["en"] = tw.group(1)
         for l in ("es", "en"):
             m = re.search(r'class="lang-item" role="option" href="([^"]*)" hreflang="%s"' % l, h)
             if not m:

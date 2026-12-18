@@ -72,6 +72,10 @@
   function twin(l) {
     var a = document.querySelector('link[rel="alternate"][hreflang="' + l + '"]');
     if (a) { try { return new URL(a.href).pathname; } catch (e) { /* old browser */ } }
+    /* an English twin kept out of Google (noindex) is not an hreflang
+       alternate, but the switcher still leads to it */
+    var m = document.querySelector('meta[name="fc-twin-' + l + '"]');
+    if (m) return m.getAttribute("content");
     return l === "en" ? "/en/" : "/";
   }
 

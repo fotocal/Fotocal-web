@@ -47,6 +47,7 @@ Last updated: 22 November 2026.
 | Rotation 4-12 | Owner OK 4 Dec: weekly refresh slot becomes a 5-page keyword rotation from 7 Dec (`docs/seo/keyword-rotation.md`, 3–5 internal links a week); English twins of new posts paused until 20 Dec; dish pages stay paused until 28 Dec | Done (4 Dec) |
 | Site health 4-12 | Owner OK 4 Dec: weekly site health check after each Monday post (`tools/seo/site_health.py` + the live half in the `weekly-watchdog` Action), one safe fix a week, running list in `docs/seo/site-health.md`; Tuesday watchdog fails and GitHub emails the owner if no post landed | Done (4 Dec) |
 | Coach Kal page 7-12 | /coach-kal-ia/ and /en/coach-kal-ai/ (exact URLs the app opens), same template as /metodologia/; footer link; in the sitemap. The build gained LOCALIZED_PATHS for an English slug that differs from the Spanish one | Done (7 Dec) |
+| Spain first 18-12 | Owner: Spain is the market, English is not. The 63 English dish pages are noindex and out of the sitemap (342 → 279 URLs); Spanish pages and the blog unchanged. Weekly Monday routine and Tuesday check paused until the owner says. Work order from now: Spanish indexing, titles, descriptions, internal links | Done (18 Dec) |
 <!-- v3-rows -->
 
 Also live outside the numbered PARTs: yearly offer from `tools/pricing.json` (11 Nov), calculator result layout, header at 200 % text, Search Console fixes (no language redirect, schema dates with time zone, inlined home CSS, balanced related-dish links), five strengthened posts (13 Nov).
